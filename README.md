@@ -82,6 +82,13 @@ The application includes an interactive web dashboard accessible at **`http://lo
 4. **CSV Export**:
    - Download raw model predictions (`raw_predictions.csv`) or aggregated metrics summaries (`summary_metrics.csv`).
 
+### Included Benchmark Resources & Experiment Data
+
+The repository includes pre-packaged datasets in `src/main/resources/boms/`:
+
+- 📄 **`bom_entity_matching_golden_dataset.csv`**: Golden benchmark dataset containing part pairs stratified by difficulty buckets with ground truth labels (`MATCH`/`NO_MATCH`) and simulated data issues (e.g. capitalization variance, missing spaces, formatting artifacts).
+- 📊 **`raw_predictions-2.csv`**: Completed experiment evaluation results containing pair-by-pair vector similarity scores, model predictions, outcomes (`TP`/`FP`/`FN`/`TN`), and detailed step-by-step LLM reasoning.
+
 ---
 
 ## API Reference

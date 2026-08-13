@@ -1,0 +1,5501 @@
+"Pair_ID","Part_A","Part_B","Ground_Truth","Difficulty_Bucket","EM_Issue_Simulated"
+"P001","{
+      ""partId"": ""PART-10001"",
+""description"": ""Brake Rotor, Vented, Front Left"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10002"",
+""description"": ""brake Rotor, Vented, Front Left"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P002","{
+      ""partId"": ""PART-10003"",
+""description"": ""Brake Rotor, Vented, Front Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10004"",
+""description"": ""Brake Rotor,Vented,Front Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P003","{
+      ""partId"": ""PART-10005"",
+""description"": ""Brake Rotor, Vented, Rear Left"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10006"",
+""description"": ""Brake  Rotor, Vented, Rear Left"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P004","{
+      ""partId"": ""PART-10007"",
+""description"": ""Brake Rotor, Vented, Rear Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10008"",
+""description"": ""Brake Rotor Vented, Rear Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Missing Comma"
+"P005","{
+      ""partId"": ""PART-10009"",
+""description"": ""Brake Rotor, Vented, Front"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10010"",
+""description"": ""Brake Rotor, Vented, Front "",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P006","{
+      ""partId"": ""PART-10011"",
+""description"": ""Brake Caliper Assembly, Front Left"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10012"",
+""description"": ""brake Caliper Assembly, Front Left"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P007","{
+      ""partId"": ""PART-10013"",
+""description"": ""Brake Caliper Assembly, Front Right"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10014"",
+""description"": ""Brake Caliper Assembly,Front Right"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P008","{
+      ""partId"": ""PART-10015"",
+""description"": ""Brake Caliper Assembly, Rear Left"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10016"",
+""description"": ""Brake  Caliper Assembly, Rear Left"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P009","{
+      ""partId"": ""PART-10017"",
+""description"": ""Brake Caliper Assembly, Rear Right"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10018"",
+""description"": ""Brake Caliper Assembly Rear Right"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Missing Comma"
+"P010","{
+      ""partId"": ""PART-10019"",
+""description"": ""Brake Caliper Assembly, Front"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10020"",
+""description"": ""Brake Caliper Assembly, Front "",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P011","{
+      ""partId"": ""PART-10021"",
+""description"": ""Brake Pad Set, Front"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10022"",
+""description"": ""brake Pad Set, Front"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P012","{
+      ""partId"": ""PART-10023"",
+""description"": ""Brake Pad Set, Rear"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10024"",
+""description"": ""Brake Pad Set,Rear"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P013","{
+      ""partId"": ""PART-10025"",
+""description"": ""Brake Pad Set, Front Left"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10026"",
+""description"": ""Brake  Pad Set, Front Left"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P014","{
+      ""partId"": ""PART-10027"",
+""description"": ""Brake Pad Set, Front Right"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10028"",
+""description"": ""Brake Pad Set Front Right"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Missing Comma"
+"P015","{
+      ""partId"": ""PART-10029"",
+""description"": ""Brake Pad Set, Rear Axle"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10030"",
+""description"": ""Brake Pad Set, Rear Axle "",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P016","{
+      ""partId"": ""PART-10031"",
+""description"": ""Wheel Speed Sensor, Front Left"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10032"",
+""description"": ""wheel Speed Sensor, Front Left"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P017","{
+      ""partId"": ""PART-10033"",
+""description"": ""Wheel Speed Sensor, Front Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10034"",
+""description"": ""Wheel Speed Sensor,Front Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P018","{
+      ""partId"": ""PART-10035"",
+""description"": ""Wheel Speed Sensor, Rear Left"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10036"",
+""description"": ""Wheel  Speed Sensor, Rear Left"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P019","{
+      ""partId"": ""PART-10037"",
+""description"": ""Wheel Speed Sensor, Rear Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10038"",
+""description"": ""Wheel Speed Sensor Rear Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Missing Comma"
+"P020","{
+      ""partId"": ""PART-10039"",
+""description"": ""Wheel Speed Sensor, Front"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10040"",
+""description"": ""Wheel Speed Sensor, Front "",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P021","{
+      ""partId"": ""PART-10041"",
+""description"": ""Wheel Bearing Hub Unit, Front Left"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10042"",
+""description"": ""wheel Bearing Hub Unit, Front Left"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P022","{
+      ""partId"": ""PART-10043"",
+""description"": ""Wheel Bearing Hub Unit, Front Right"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10044"",
+""description"": ""Wheel Bearing Hub Unit,Front Right"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P023","{
+      ""partId"": ""PART-10045"",
+""description"": ""Wheel Bearing Hub Unit, Rear Left"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10046"",
+""description"": ""Wheel  Bearing Hub Unit, Rear Left"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P024","{
+      ""partId"": ""PART-10047"",
+""description"": ""Wheel Bearing Hub Unit, Rear Right"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10048"",
+""description"": ""Wheel Bearing Hub Unit Rear Right"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Missing Comma"
+"P025","{
+      ""partId"": ""PART-10049"",
+""description"": ""Wheel Bearing Hub Unit, Front"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10050"",
+""description"": ""Wheel Bearing Hub Unit, Front "",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P026","{
+      ""partId"": ""PART-10051"",
+""description"": ""Wheel Stud, Front Left"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10052"",
+""description"": ""wheel Stud, Front Left"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P027","{
+      ""partId"": ""PART-10053"",
+""description"": ""Wheel Stud, Front Right"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10054"",
+""description"": ""Wheel Stud,Front Right"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P028","{
+      ""partId"": ""PART-10055"",
+""description"": ""Wheel Stud, Rear Left"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10056"",
+""description"": ""Wheel  Stud, Rear Left"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P029","{
+      ""partId"": ""PART-10057"",
+""description"": ""Wheel Stud, Rear Right"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10058"",
+""description"": ""Wheel Stud Rear Right"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Missing Comma"
+"P030","{
+      ""partId"": ""PART-10059"",
+""description"": ""Wheel Stud, Front"",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10060"",
+""description"": ""Wheel Stud, Front "",
+""sfc"": ""SFC-336"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P031","{
+      ""partId"": ""PART-10061"",
+""description"": ""Coil Spring, Front Left"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10062"",
+""description"": ""coil Spring, Front Left"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P032","{
+      ""partId"": ""PART-10063"",
+""description"": ""Coil Spring, Front Right"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10064"",
+""description"": ""Coil Spring,Front Right"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P033","{
+      ""partId"": ""PART-10065"",
+""description"": ""Coil Spring, Rear Left"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10066"",
+""description"": ""Coil  Spring, Rear Left"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P034","{
+      ""partId"": ""PART-10067"",
+""description"": ""Coil Spring, Rear Right"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10068"",
+""description"": ""Coil Spring Rear Right"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Comma"
+"P035","{
+      ""partId"": ""PART-10069"",
+""description"": ""Coil Spring, Front"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10070"",
+""description"": ""Coil Spring, Front "",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P036","{
+      ""partId"": ""PART-10071"",
+""description"": ""Shock Absorber, Front Left"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10072"",
+""description"": ""shock Absorber, Front Left"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P037","{
+      ""partId"": ""PART-10073"",
+""description"": ""Shock Absorber, Front Right"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10074"",
+""description"": ""Shock Absorber,Front Right"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P038","{
+      ""partId"": ""PART-10075"",
+""description"": ""Shock Absorber, Rear Left"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10076"",
+""description"": ""Shock  Absorber, Rear Left"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P039","{
+      ""partId"": ""PART-10077"",
+""description"": ""Shock Absorber, Rear Right"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10078"",
+""description"": ""Shock Absorber Rear Right"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Comma"
+"P040","{
+      ""partId"": ""PART-10079"",
+""description"": ""Shock Absorber, Rear"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10080"",
+""description"": ""Shock Absorber, Rear "",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P041","{
+      ""partId"": ""PART-10081"",
+""description"": ""Strut Assembly, Front Left"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10082"",
+""description"": ""strut Assembly, Front Left"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P042","{
+      ""partId"": ""PART-10083"",
+""description"": ""Strut Assembly, Front Right"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10084"",
+""description"": ""Strut Assembly,Front Right"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P043","{
+      ""partId"": ""PART-10085"",
+""description"": ""Strut Assembly, Rear Left"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10086"",
+""description"": ""Strut  Assembly, Rear Left"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P044","{
+      ""partId"": ""PART-10087"",
+""description"": ""Strut Assembly, Rear Right"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10088"",
+""description"": ""Strut Assembly Rear Right"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Comma"
+"P045","{
+      ""partId"": ""PART-10089"",
+""description"": ""Strut Assembly, Front"",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10090"",
+""description"": ""Strut Assembly, Front "",
+""sfc"": ""SFC-357"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P046","{
+      ""partId"": ""PART-10091"",
+""description"": ""Sway Bar Link, Front Left"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10092"",
+""description"": ""sway Bar Link, Front Left"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P047","{
+      ""partId"": ""PART-10093"",
+""description"": ""Sway Bar Link, Front Right"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10094"",
+""description"": ""Sway Bar Link,Front Right"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P048","{
+      ""partId"": ""PART-10095"",
+""description"": ""Sway Bar Link, Rear Left"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10096"",
+""description"": ""Sway  Bar Link, Rear Left"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P049","{
+      ""partId"": ""PART-10097"",
+""description"": ""Sway Bar Link, Rear Right"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10098"",
+""description"": ""Sway Bar Link Rear Right"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Comma"
+"P050","{
+      ""partId"": ""PART-10099"",
+""description"": ""Sway Bar Link, Front"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10100"",
+""description"": ""Sway Bar Link, Front "",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P051","{
+      ""partId"": ""PART-10101"",
+""description"": ""Tie Rod End, Front Left"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10102"",
+""description"": ""tie Rod End, Front Left"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P052","{
+      ""partId"": ""PART-10103"",
+""description"": ""Tie Rod End, Front Right"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10104"",
+""description"": ""Tie Rod End,Front Right"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P053","{
+      ""partId"": ""PART-10105"",
+""description"": ""Tie Rod End, Inner Left"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10106"",
+""description"": ""Tie  Rod End, Inner Left"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P054","{
+      ""partId"": ""PART-10107"",
+""description"": ""Tie Rod End, Inner Right"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10108"",
+""description"": ""Tie Rod End Inner Right"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 1","Missing Comma"
+"P055","{
+      ""partId"": ""PART-10109"",
+""description"": ""Tie Rod End, Outer Left"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10110"",
+""description"": ""Tie Rod End, Outer Left "",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P056","{
+      ""partId"": ""PART-10111"",
+""description"": ""Control Arm, Lower, Front Left"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10112"",
+""description"": ""control Arm, Lower, Front Left"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P057","{
+      ""partId"": ""PART-10113"",
+""description"": ""Control Arm, Lower, Front Right"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10114"",
+""description"": ""Control Arm,Lower,Front Right"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P058","{
+      ""partId"": ""PART-10115"",
+""description"": ""Control Arm, Lower, Rear Left"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10116"",
+""description"": ""Control  Arm, Lower, Rear Left"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P059","{
+      ""partId"": ""PART-10117"",
+""description"": ""Control Arm, Lower, Rear Right"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10118"",
+""description"": ""Control Arm Lower, Rear Right"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Missing Comma"
+"P060","{
+      ""partId"": ""PART-10119"",
+""description"": ""Control Arm, Lower, Front"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10120"",
+""description"": ""Control Arm, Lower, Front "",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P061","{
+      ""partId"": ""PART-10121"",
+""description"": ""CV Axle Shaft, Front Left"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10122"",
+""description"": ""cV Axle Shaft, Front Left"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P062","{
+      ""partId"": ""PART-10123"",
+""description"": ""CV Axle Shaft, Front Right"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10124"",
+""description"": ""CV Axle Shaft,Front Right"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P063","{
+      ""partId"": ""PART-10125"",
+""description"": ""CV Axle Shaft, Rear Left"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10126"",
+""description"": ""CV  Axle Shaft, Rear Left"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P064","{
+      ""partId"": ""PART-10127"",
+""description"": ""CV Axle Shaft, Rear Right"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10128"",
+""description"": ""CV Axle Shaft Rear Right"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","MATCH","Bucket 1","Missing Comma"
+"P065","{
+      ""partId"": ""PART-10129"",
+""description"": ""CV Axle Shaft, Front"",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10130"",
+""description"": ""CV Axle Shaft, Front "",
+""sfc"": ""SFC-351"",
+""path"": ""Drivetrain/Axle""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P066","{
+      ""partId"": ""PART-10131"",
+""description"": ""Headlamp Assembly, LH"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10132"",
+""description"": ""headlamp Assembly, LH"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P067","{
+      ""partId"": ""PART-10133"",
+""description"": ""Headlamp Assembly, RH"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10134"",
+""description"": ""Headlamp Assembly,RH"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P068","{
+      ""partId"": ""PART-10135"",
+""description"": ""Headlamp Assembly, LH, Halogen"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10136"",
+""description"": ""Headlamp  Assembly, LH, Halogen"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P069","{
+      ""partId"": ""PART-10137"",
+""description"": ""Headlamp Assembly, RH, Halogen"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10138"",
+""description"": ""Headlamp Assembly RH, Halogen"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Missing Comma"
+"P070","{
+      ""partId"": ""PART-10139"",
+""description"": ""Headlamp Assembly, LH, LED"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10140"",
+""description"": ""Headlamp Assembly, LH, LED "",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P071","{
+      ""partId"": ""PART-10141"",
+""description"": ""Tail Lamp Assembly, LH"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10142"",
+""description"": ""tail Lamp Assembly, LH"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P072","{
+      ""partId"": ""PART-10143"",
+""description"": ""Tail Lamp Assembly, RH"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10144"",
+""description"": ""Tail Lamp Assembly,RH"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P073","{
+      ""partId"": ""PART-10145"",
+""description"": ""Tail Lamp Assembly, LH, Outer"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10146"",
+""description"": ""Tail  Lamp Assembly, LH, Outer"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P074","{
+      ""partId"": ""PART-10147"",
+""description"": ""Tail Lamp Assembly, RH, Outer"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10148"",
+""description"": ""Tail Lamp Assembly RH, Outer"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Missing Comma"
+"P075","{
+      ""partId"": ""PART-10149"",
+""description"": ""Tail Lamp Assembly, LH, Inner"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10150"",
+""description"": ""Tail Lamp Assembly, LH, Inner "",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P076","{
+      ""partId"": ""PART-10151"",
+""description"": ""Fog Lamp Assembly, Front Left"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10152"",
+""description"": ""fog Lamp Assembly, Front Left"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P077","{
+      ""partId"": ""PART-10153"",
+""description"": ""Fog Lamp Assembly, Front Right"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10154"",
+""description"": ""Fog Lamp Assembly,Front Right"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P078","{
+      ""partId"": ""PART-10155"",
+""description"": ""Fog Lamp Assembly, LH"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10156"",
+""description"": ""Fog  Lamp Assembly, LH"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P079","{
+      ""partId"": ""PART-10157"",
+""description"": ""Fog Lamp Assembly, RH"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10158"",
+""description"": ""Fog Lamp Assembly RH"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Missing Comma"
+"P080","{
+      ""partId"": ""PART-10159"",
+""description"": ""Fog Lamp Assembly, Front LH"",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10160"",
+""description"": ""Fog Lamp Assembly, Front LH "",
+""sfc"": ""SFC-507"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P081","{
+      ""partId"": ""PART-10161"",
+""description"": ""Turn Signal Lamp, Front Left"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10162"",
+""description"": ""turn Signal Lamp, Front Left"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P082","{
+      ""partId"": ""PART-10163"",
+""description"": ""Turn Signal Lamp, Front Right"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10164"",
+""description"": ""Turn Signal Lamp,Front Right"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P083","{
+      ""partId"": ""PART-10165"",
+""description"": ""Turn Signal Lamp, Side Left"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10166"",
+""description"": ""Turn  Signal Lamp, Side Left"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P084","{
+      ""partId"": ""PART-10167"",
+""description"": ""Turn Signal Lamp, Side Right"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10168"",
+""description"": ""Turn Signal Lamp Side Right"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Missing Comma"
+"P085","{
+      ""partId"": ""PART-10169"",
+""description"": ""Turn Signal Lamp, Rear Left"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10170"",
+""description"": ""Turn Signal Lamp, Rear Left "",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P086","{
+      ""partId"": ""PART-10171"",
+""description"": ""Door Handle, Outer, Front Left"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10172"",
+""description"": ""door Handle, Outer, Front Left"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P087","{
+      ""partId"": ""PART-10173"",
+""description"": ""Door Handle, Outer, Front Right"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10174"",
+""description"": ""Door Handle,Outer,Front Right"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P088","{
+      ""partId"": ""PART-10175"",
+""description"": ""Door Handle, Outer, Rear Left"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10176"",
+""description"": ""Door  Handle, Outer, Rear Left"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P089","{
+      ""partId"": ""PART-10177"",
+""description"": ""Door Handle, Outer, Rear Right"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10178"",
+""description"": ""Door Handle Outer, Rear Right"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Missing Comma"
+"P090","{
+      ""partId"": ""PART-10179"",
+""description"": ""Door Handle, Outer, Driver Side"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10180"",
+""description"": ""Door Handle, Outer, Driver Side "",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P091","{
+      ""partId"": ""PART-10181"",
+""description"": ""Door Lock Actuator, Front Left"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10182"",
+""description"": ""door Lock Actuator, Front Left"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P092","{
+      ""partId"": ""PART-10183"",
+""description"": ""Door Lock Actuator, Front Right"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10184"",
+""description"": ""Door Lock Actuator,Front Right"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P093","{
+      ""partId"": ""PART-10185"",
+""description"": ""Door Lock Actuator, Rear Left"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10186"",
+""description"": ""Door  Lock Actuator, Rear Left"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P094","{
+      ""partId"": ""PART-10187"",
+""description"": ""Door Lock Actuator, Rear Right"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10188"",
+""description"": ""Door Lock Actuator Rear Right"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Missing Comma"
+"P095","{
+      ""partId"": ""PART-10189"",
+""description"": ""Door Lock Actuator, Driver Side"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10190"",
+""description"": ""Door Lock Actuator, Driver Side "",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P096","{
+      ""partId"": ""PART-10191"",
+""description"": ""Power Window Motor, Front Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10192"",
+""description"": ""power Window Motor, Front Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P097","{
+      ""partId"": ""PART-10193"",
+""description"": ""Power Window Motor, Front Right"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10194"",
+""description"": ""Power Window Motor,Front Right"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P098","{
+      ""partId"": ""PART-10195"",
+""description"": ""Power Window Motor, Rear Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10196"",
+""description"": ""Power  Window Motor, Rear Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P099","{
+      ""partId"": ""PART-10197"",
+""description"": ""Power Window Motor, Rear Right"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10198"",
+""description"": ""Power Window Motor Rear Right"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Missing Comma"
+"P100","{
+      ""partId"": ""PART-10199"",
+""description"": ""Power Window Motor, Driver Side"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10200"",
+""description"": ""Power Window Motor, Driver Side "",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P101","{
+      ""partId"": ""PART-10201"",
+""description"": ""Door Weatherstrip Seal, Front Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10202"",
+""description"": ""door Weatherstrip Seal, Front Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P102","{
+      ""partId"": ""PART-10203"",
+""description"": ""Door Weatherstrip Seal, Front Right"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10204"",
+""description"": ""Door Weatherstrip Seal,Front Right"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P103","{
+      ""partId"": ""PART-10205"",
+""description"": ""Door Weatherstrip Seal, Rear Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10206"",
+""description"": ""Door  Weatherstrip Seal, Rear Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P104","{
+      ""partId"": ""PART-10207"",
+""description"": ""Door Weatherstrip Seal, Rear Right"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10208"",
+""description"": ""Door Weatherstrip Seal Rear Right"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Missing Comma"
+"P105","{
+      ""partId"": ""PART-10209"",
+""description"": ""Door Weatherstrip Seal, Driver Side"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10210"",
+""description"": ""Door Weatherstrip Seal, Driver Side "",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P106","{
+      ""partId"": ""PART-10211"",
+""description"": ""Side Mirror Assembly, Power Fold, Left"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","{
+      ""partId"": ""PART-10212"",
+""description"": ""side Mirror Assembly, Power Fold, Left"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P107","{
+      ""partId"": ""PART-10213"",
+""description"": ""Side Mirror Assembly, Power Fold, Right"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","{
+      ""partId"": ""PART-10214"",
+""description"": ""Side Mirror Assembly,Power Fold,Right"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P108","{
+      ""partId"": ""PART-10215"",
+""description"": ""Side Mirror Assembly, Power Fold, Driver Side"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","{
+      ""partId"": ""PART-10216"",
+""description"": ""Side  Mirror Assembly, Power Fold, Driver Side"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P109","{
+      ""partId"": ""PART-10217"",
+""description"": ""Side Mirror Assembly, Power Fold, Passenger Side"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","{
+      ""partId"": ""PART-10218"",
+""description"": ""Side Mirror Assembly Power Fold, Passenger Side"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","MATCH","Bucket 1","Missing Comma"
+"P110","{
+      ""partId"": ""PART-10219"",
+""description"": ""Side Mirror Assembly, Power Fold, Left, Heated"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","{
+      ""partId"": ""PART-10220"",
+""description"": ""Side Mirror Assembly, Power Fold, Left, Heated "",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P111","{
+      ""partId"": ""PART-10221"",
+""description"": ""Fender Liner, Splash Shield, Front Left"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","{
+      ""partId"": ""PART-10222"",
+""description"": ""fender Liner, Splash Shield, Front Left"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P112","{
+      ""partId"": ""PART-10223"",
+""description"": ""Fender Liner, Splash Shield, Front Right"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","{
+      ""partId"": ""PART-10224"",
+""description"": ""Fender Liner,Splash Shield,Front Right"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P113","{
+      ""partId"": ""PART-10225"",
+""description"": ""Fender Liner, Splash Shield, Rear Left"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","{
+      ""partId"": ""PART-10226"",
+""description"": ""Fender  Liner, Splash Shield, Rear Left"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P114","{
+      ""partId"": ""PART-10227"",
+""description"": ""Fender Liner, Splash Shield, Rear Right"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","{
+      ""partId"": ""PART-10228"",
+""description"": ""Fender Liner Splash Shield, Rear Right"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","MATCH","Bucket 1","Missing Comma"
+"P115","{
+      ""partId"": ""PART-10229"",
+""description"": ""Fender Liner, Splash Shield, Front"",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","{
+      ""partId"": ""PART-10230"",
+""description"": ""Fender Liner, Splash Shield, Front "",
+""sfc"": ""SFC-726"",
+""path"": ""Body/Exterior""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P116","{
+      ""partId"": ""PART-10231"",
+""description"": ""Exhaust Hanger Bracket, Front"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","{
+      ""partId"": ""PART-10232"",
+""description"": ""exhaust Hanger Bracket, Front"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P117","{
+      ""partId"": ""PART-10233"",
+""description"": ""Exhaust Hanger Bracket, Rear"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","{
+      ""partId"": ""PART-10234"",
+""description"": ""Exhaust Hanger Bracket,Rear"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P118","{
+      ""partId"": ""PART-10235"",
+""description"": ""Exhaust Hanger Bracket, Center"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","{
+      ""partId"": ""PART-10236"",
+""description"": ""Exhaust  Hanger Bracket, Center"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P119","{
+      ""partId"": ""PART-10237"",
+""description"": ""Exhaust Hanger Bracket, Mid"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","{
+      ""partId"": ""PART-10238"",
+""description"": ""Exhaust Hanger Bracket Mid"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","MATCH","Bucket 1","Missing Comma"
+"P120","{
+      ""partId"": ""PART-10239"",
+""description"": ""Exhaust Hanger Bracket, Rear Left"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","{
+      ""partId"": ""PART-10240"",
+""description"": ""Exhaust Hanger Bracket, Rear Left "",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P121","{
+      ""partId"": ""PART-10241"",
+""description"": ""Parking Assist Sensor, Front Left"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","{
+      ""partId"": ""PART-10242"",
+""description"": ""parking Assist Sensor, Front Left"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","MATCH","Bucket 1","Capitalization Variance"
+"P122","{
+      ""partId"": ""PART-10243"",
+""description"": ""Parking Assist Sensor, Front Right"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","{
+      ""partId"": ""PART-10244"",
+""description"": ""Parking Assist Sensor,Front Right"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","MATCH","Bucket 1","Missing Space After Comma"
+"P123","{
+      ""partId"": ""PART-10245"",
+""description"": ""Parking Assist Sensor, Rear Left"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","{
+      ""partId"": ""PART-10246"",
+""description"": ""Parking  Assist Sensor, Rear Left"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","MATCH","Bucket 1","Double Space Artifact"
+"P124","{
+      ""partId"": ""PART-10247"",
+""description"": ""Parking Assist Sensor, Rear Right"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","{
+      ""partId"": ""PART-10248"",
+""description"": ""Parking Assist Sensor Rear Right"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","MATCH","Bucket 1","Missing Comma"
+"P125","{
+      ""partId"": ""PART-10249"",
+""description"": ""Parking Assist Sensor, Rear Center"",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","{
+      ""partId"": ""PART-10250"",
+""description"": ""Parking Assist Sensor, Rear Center "",
+""sfc"": ""SFC-471"",
+""path"": ""Electrical/Sensors""
+    }","MATCH","Bucket 1","Trailing Whitespace"
+"P126","{
+      ""partId"": ""PART-10251"",
+""description"": ""Hex Bolt, M6x1.0, Grade 8.8"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","{
+      ""partId"": ""PART-10252"",
+""description"": ""Hex Bolt, M6x0.75, Grade 8.8"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","NON-MATCH","Bucket 2","Thread Pitch Mismatch (x1.0, Grade 8.8 vs x0.75, Grade 8.8)"
+"P127","{
+      ""partId"": ""PART-10253"",
+""description"": ""Hex Bolt, M8x1.25, Grade 10.9"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","{
+      ""partId"": ""PART-10254"",
+""description"": ""Hex Bolt, M8x1.50, Grade 10.9"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","NON-MATCH","Bucket 2","Thread Pitch Mismatch (x1.25, Grade 10.9 vs x1.50, Grade 10.9)"
+"P128","{
+      ""partId"": ""PART-10255"",
+""description"": ""Hex Bolt, M10x1.5, Grade 8.8"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","{
+      ""partId"": ""PART-10256"",
+""description"": ""Hex Bolt, M10x1.25, Grade 8.8"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","NON-MATCH","Bucket 2","Thread Pitch Mismatch (x1.5, Grade 8.8 vs x1.25, Grade 8.8)"
+"P129","{
+      ""partId"": ""PART-10257"",
+""description"": ""Hex Bolt, M12x1.75, Grade 10.9"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","{
+      ""partId"": ""PART-10258"",
+""description"": ""Hex Bolt, M12x1.5, Grade 10.9"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","NON-MATCH","Bucket 2","Thread Pitch Mismatch (x1.75, Grade 10.9 vs x1.5, Grade 10.9)"
+"P130","{
+      ""partId"": ""PART-10259"",
+""description"": ""Hex Bolt, M14x2.0, Grade 8.8"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","{
+      ""partId"": ""PART-10260"",
+""description"": ""Hex Bolt, M14x1.5, Grade 8.8"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","NON-MATCH","Bucket 2","Thread Pitch Mismatch (x2.0, Grade 8.8 vs x1.5, Grade 8.8)"
+"P131","{
+      ""partId"": ""PART-10261"",
+""description"": ""Cooling Fan Motor, 12V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","{
+      ""partId"": ""PART-10262"",
+""description"": ""Cooling Fan Motor, 24V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","NON-MATCH","Bucket 2","Voltage Mismatch (12V vs 24V)"
+"P132","{
+      ""partId"": ""PART-10263"",
+""description"": ""Fuel Pump, In-Tank, 12V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","{
+      ""partId"": ""PART-10264"",
+""description"": ""Fuel Pump, In-Tank, 24V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","NON-MATCH","Bucket 2","Voltage Mismatch (12V vs 24V)"
+"P133","{
+      ""partId"": ""PART-10265"",
+""description"": ""Air Suspension Compressor, 12V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","{
+      ""partId"": ""PART-10266"",
+""description"": ""Air Suspension Compressor, 24V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","NON-MATCH","Bucket 2","Voltage Mismatch (12V vs 24V)"
+"P134","{
+      ""partId"": ""PART-10267"",
+""description"": ""Power Steering Pump, Electric, 12V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","{
+      ""partId"": ""PART-10268"",
+""description"": ""Power Steering Pump, Electric, 24V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","NON-MATCH","Bucket 2","Voltage Mismatch (12V vs 24V)"
+"P135","{
+      ""partId"": ""PART-10269"",
+""description"": ""Blower Motor, HVAC, 12V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","{
+      ""partId"": ""PART-10270"",
+""description"": ""Blower Motor, HVAC, 24V"",
+""sfc"": ""SFC-615"",
+""path"": ""Electrical/Actuation""
+    }","NON-MATCH","Bucket 2","Voltage Mismatch (12V vs 24V)"
+"P136","{
+      ""partId"": ""PART-10271"",
+""description"": ""Tie Rod End, Left Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10272"",
+""description"": ""Tie Rod End, Right Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 2","Thread Handedness Mismatch (Left Hand Thread vs Right Hand Thread)"
+"P137","{
+      ""partId"": ""PART-10273"",
+""description"": ""Steering Drag Link, Left Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10274"",
+""description"": ""Steering Drag Link, Right Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 2","Thread Handedness Mismatch (Left Hand Thread vs Right Hand Thread)"
+"P138","{
+      ""partId"": ""PART-10275"",
+""description"": ""Idler Arm Adjusting Sleeve, Left Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10276"",
+""description"": ""Idler Arm Adjusting Sleeve, Right Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 2","Thread Handedness Mismatch (Left Hand Thread vs Right Hand Thread)"
+"P139","{
+      ""partId"": ""PART-10277"",
+""description"": ""Turnbuckle, Steering Linkage, Left Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10278"",
+""description"": ""Turnbuckle, Steering Linkage, Right Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 2","Thread Handedness Mismatch (Left Hand Thread vs Right Hand Thread)"
+"P140","{
+      ""partId"": ""PART-10279"",
+""description"": ""Center Link Adjuster, Left Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10280"",
+""description"": ""Center Link Adjuster, Right Hand Thread"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 2","Thread Handedness Mismatch (Left Hand Thread vs Right Hand Thread)"
+"P141","{
+      ""partId"": ""PART-10281"",
+""description"": ""Brake Caliper, Front, LH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10282"",
+""description"": ""Brake Caliper, Front, RH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Orientation Mismatch (LH vs RH) (LH vs RH)"
+"P142","{
+      ""partId"": ""PART-10283"",
+""description"": ""Headlamp Assembly, LH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10284"",
+""description"": ""Headlamp Assembly, RH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Orientation Mismatch (LH vs RH) (LH vs RH)"
+"P143","{
+      ""partId"": ""PART-10285"",
+""description"": ""Door Mirror Assembly, LH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10286"",
+""description"": ""Door Mirror Assembly, RH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Orientation Mismatch (LH vs RH) (LH vs RH)"
+"P144","{
+      ""partId"": ""PART-10287"",
+""description"": ""CV Axle Shaft, Front, LH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10288"",
+""description"": ""CV Axle Shaft, Front, RH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Orientation Mismatch (LH vs RH) (LH vs RH)"
+"P145","{
+      ""partId"": ""PART-10289"",
+""description"": ""Strut Assembly, Front, LH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10290"",
+""description"": ""Strut Assembly, Front, RH"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Orientation Mismatch (LH vs RH) (LH vs RH)"
+"P146","{
+      ""partId"": ""PART-10291"",
+""description"": ""Oxygen Sensor, Heated, 4-Wire"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10292"",
+""description"": ""Oxygen Sensor, Heated, 3-Wire"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 2","Wire Count Mismatch (4-Wire vs 3-Wire)"
+"P147","{
+      ""partId"": ""PART-10293"",
+""description"": ""Wheel Speed Sensor, ABS, 3-Wire"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10294"",
+""description"": ""Wheel Speed Sensor, ABS, 2-Wire"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 2","Wire Count Mismatch (3-Wire vs 2-Wire)"
+"P148","{
+      ""partId"": ""PART-10295"",
+""description"": ""MAP Sensor, 4-Pin"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10296"",
+""description"": ""MAP Sensor, 3-Pin"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 2","Wire Count Mismatch (4-Pin vs 3-Pin)"
+"P149","{
+      ""partId"": ""PART-10297"",
+""description"": ""Throttle Position Sensor, 4-Wire"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10298"",
+""description"": ""Throttle Position Sensor, 3-Wire"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 2","Wire Count Mismatch (4-Wire vs 3-Wire)"
+"P150","{
+      ""partId"": ""PART-10299"",
+""description"": ""Camshaft Position Sensor, 3-Wire"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10300"",
+""description"": ""Camshaft Position Sensor, 2-Wire"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 2","Wire Count Mismatch (3-Wire vs 2-Wire)"
+"P151","{
+      ""partId"": ""PART-10301"",
+""description"": ""Wheel Hub Bearing Unit, 5-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10302"",
+""description"": ""Wheel Hub Bearing Unit, 4-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Bolt Pattern Mismatch (5-Lug vs 4-Lug)"
+"P152","{
+      ""partId"": ""PART-10303"",
+""description"": ""Brake Drum, Rear, 5-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10304"",
+""description"": ""Brake Drum, Rear, 4-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Bolt Pattern Mismatch (5-Lug vs 4-Lug)"
+"P153","{
+      ""partId"": ""PART-10305"",
+""description"": ""Spare Wheel Carrier, 5-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10306"",
+""description"": ""Spare Wheel Carrier, 6-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Bolt Pattern Mismatch (5-Lug vs 6-Lug)"
+"P154","{
+      ""partId"": ""PART-10307"",
+""description"": ""Steel Wheel Rim, 16in, 5-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10308"",
+""description"": ""Steel Wheel Rim, 16in, 4-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Bolt Pattern Mismatch (5-Lug vs 4-Lug)"
+"P155","{
+      ""partId"": ""PART-10309"",
+""description"": ""Brake Rotor, Rear, 5-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10310"",
+""description"": ""Brake Rotor, Rear, 6-Lug"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Bolt Pattern Mismatch (5-Lug vs 6-Lug)"
+"P156","{
+      ""partId"": ""PART-10311"",
+""description"": ""Radiator Cap, 1.1 Bar"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10312"",
+""description"": ""Radiator Cap, 1.4 Bar"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 2","Pressure Rating Mismatch (1.1 Bar vs 1.4 Bar)"
+"P157","{
+      ""partId"": ""PART-10313"",
+""description"": ""Oil Pressure Relief Valve, 4.5 Bar"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10314"",
+""description"": ""Oil Pressure Relief Valve, 6.0 Bar"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 2","Pressure Rating Mismatch (4.5 Bar vs 6.0 Bar)"
+"P158","{
+      ""partId"": ""PART-10315"",
+""description"": ""Fuel Pressure Regulator, 3.0 Bar"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10316"",
+""description"": ""Fuel Pressure Regulator, 4.0 Bar"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 2","Pressure Rating Mismatch (3.0 Bar vs 4.0 Bar)"
+"P159","{
+      ""partId"": ""PART-10317"",
+""description"": ""EVAP Purge Valve, 0.5 Bar Rated"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10318"",
+""description"": ""EVAP Purge Valve, 1.0 Bar Rated"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 2","Pressure Rating Mismatch (0.5 Bar Rated vs 1.0 Bar Rated)"
+"P160","{
+      ""partId"": ""PART-10319"",
+""description"": ""Turbo Wastegate Actuator, 0.8 Bar Spring"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10320"",
+""description"": ""Turbo Wastegate Actuator, 1.2 Bar Spring"",
+""sfc"": ""SFC-613"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 2","Pressure Rating Mismatch (0.8 Bar Spring vs 1.2 Bar Spring)"
+"P161","{
+      ""partId"": ""PART-10321"",
+""description"": ""Spark Plug, Cyl 1, Heat Range 6"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10322"",
+""description"": ""Spark Plug, Cyl 1, Heat Range 7"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 2","Heat Range Mismatch (Heat Range 6 vs Heat Range 7)"
+"P162","{
+      ""partId"": ""PART-10323"",
+""description"": ""Spark Plug, Cyl 2, Heat Range 5"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10324"",
+""description"": ""Spark Plug, Cyl 2, Heat Range 6"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 2","Heat Range Mismatch (Heat Range 5 vs Heat Range 6)"
+"P163","{
+      ""partId"": ""PART-10325"",
+""description"": ""Spark Plug, Cyl 3, Heat Range 7"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10326"",
+""description"": ""Spark Plug, Cyl 3, Heat Range 8"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 2","Heat Range Mismatch (Heat Range 7 vs Heat Range 8)"
+"P164","{
+      ""partId"": ""PART-10327"",
+""description"": ""Spark Plug, Cyl 4, Heat Range 4"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10328"",
+""description"": ""Spark Plug, Cyl 4, Heat Range 5"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 2","Heat Range Mismatch (Heat Range 4 vs Heat Range 5)"
+"P165","{
+      ""partId"": ""PART-10329"",
+""description"": ""Spark Plug, Cyl 5, Heat Range 8"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10330"",
+""description"": ""Spark Plug, Cyl 5, Heat Range 9"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 2","Heat Range Mismatch (Heat Range 8 vs Heat Range 9)"
+"P166","{
+      ""partId"": ""PART-10331"",
+""description"": ""Drive Shaft, Left, Manual Trans"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10332"",
+""description"": ""Drive Shaft, Left, Automatic Trans"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","NON-MATCH","Bucket 2","Transmission Compatibility Mismatch (Manual Trans vs Automatic Trans)"
+"P167","{
+      ""partId"": ""PART-10333"",
+""description"": ""Flywheel Assembly, Manual Trans"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10334"",
+""description"": ""Flywheel Assembly, Automatic Trans (Flexplate)"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","NON-MATCH","Bucket 2","Transmission Compatibility Mismatch (Manual Trans vs Automatic Trans (Flexplate))"
+"P168","{
+      ""partId"": ""PART-10335"",
+""description"": ""Clutch Master Cylinder, Manual Trans"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10336"",
+""description"": ""Clutch Master Cylinder, n/a (Automatic Trans)"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","NON-MATCH","Bucket 2","Transmission Compatibility Mismatch (Manual Trans vs n/a (Automatic Trans))"
+"P169","{
+      ""partId"": ""PART-10337"",
+""description"": ""Shift Linkage Bushing, Manual Trans"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10338"",
+""description"": ""Shift Linkage Bushing, Automatic Trans"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","NON-MATCH","Bucket 2","Transmission Compatibility Mismatch (Manual Trans vs Automatic Trans)"
+"P170","{
+      ""partId"": ""PART-10339"",
+""description"": ""Engine Mount, Rear, Manual Trans"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","{
+      ""partId"": ""PART-10340"",
+""description"": ""Engine Mount, Rear, Automatic Trans"",
+""sfc"": ""SFC-350"",
+""path"": ""Drivetrain/Axle""
+    }","NON-MATCH","Bucket 2","Transmission Compatibility Mismatch (Manual Trans vs Automatic Trans)"
+"P171","{
+      ""partId"": ""PART-10341"",
+""description"": ""Coil Spring, Front, 450 N/mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10342"",
+""description"": ""Coil Spring, Front, 480 N/mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Spring Rate Mismatch (450 N/mm vs 480 N/mm)"
+"P172","{
+      ""partId"": ""PART-10343"",
+""description"": ""Coil Spring, Rear, 320 N/mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10344"",
+""description"": ""Coil Spring, Rear, 350 N/mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Spring Rate Mismatch (320 N/mm vs 350 N/mm)"
+"P173","{
+      ""partId"": ""PART-10345"",
+""description"": ""Coil Spring, Front Sport, 520 N/mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10346"",
+""description"": ""Coil Spring, Front Sport, 560 N/mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Spring Rate Mismatch (520 N/mm vs 560 N/mm)"
+"P174","{
+      ""partId"": ""PART-10347"",
+""description"": ""Coil Spring, Rear Heavy-Duty, 400 N/mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10348"",
+""description"": ""Coil Spring, Rear Heavy-Duty, 430 N/mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Spring Rate Mismatch (400 N/mm vs 430 N/mm)"
+"P175","{
+      ""partId"": ""PART-10349"",
+""description"": ""Torsion Bar, Front, 28mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10350"",
+""description"": ""Torsion Bar, Front, 30mm"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Spring Rate Mismatch (28mm vs 30mm)"
+"P176","{
+      ""partId"": ""PART-10351"",
+""description"": ""Timing Belt, 120 Teeth"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10352"",
+""description"": ""Timing Belt, 122 Teeth"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 2","Tooth Count Mismatch (120 Teeth vs 122 Teeth)"
+"P177","{
+      ""partId"": ""PART-10353"",
+""description"": ""Timing Chain, 128 Links"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10354"",
+""description"": ""Timing Chain, 130 Links"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 2","Tooth Count Mismatch (128 Links vs 130 Links)"
+"P178","{
+      ""partId"": ""PART-10355"",
+""description"": ""Camshaft Sprocket, 36 Teeth"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10356"",
+""description"": ""Camshaft Sprocket, 38 Teeth"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 2","Tooth Count Mismatch (36 Teeth vs 38 Teeth)"
+"P179","{
+      ""partId"": ""PART-10357"",
+""description"": ""Crankshaft Sprocket, 18 Teeth"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10358"",
+""description"": ""Crankshaft Sprocket, 20 Teeth"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 2","Tooth Count Mismatch (18 Teeth vs 20 Teeth)"
+"P180","{
+      ""partId"": ""PART-10359"",
+""description"": ""Serpentine Belt, 6-Rib"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10360"",
+""description"": ""Serpentine Belt, 7-Rib"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 2","Tooth Count Mismatch (6-Rib vs 7-Rib)"
+"P181","{
+      ""partId"": ""PART-10361"",
+""description"": ""Brake Pad Set, Front, Ceramic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10362"",
+""description"": ""Brake Pad Set, Front, Semi-Metallic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Friction Material Mismatch (Ceramic vs Semi-Metallic)"
+"P182","{
+      ""partId"": ""PART-10363"",
+""description"": ""Brake Pad Set, Rear, Organic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10364"",
+""description"": ""Brake Pad Set, Rear, Ceramic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Friction Material Mismatch (Organic vs Ceramic)"
+"P183","{
+      ""partId"": ""PART-10365"",
+""description"": ""Brake Pad Set, Performance, Carbon-Ceramic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10366"",
+""description"": ""Brake Pad Set, Performance, Semi-Metallic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Friction Material Mismatch (Carbon-Ceramic vs Semi-Metallic)"
+"P184","{
+      ""partId"": ""PART-10367"",
+""description"": ""Brake Pad Set, Heavy-Duty, Semi-Metallic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10368"",
+""description"": ""Brake Pad Set, Heavy-Duty, Organic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Friction Material Mismatch (Semi-Metallic vs Organic)"
+"P185","{
+      ""partId"": ""PART-10369"",
+""description"": ""Clutch Disc Facing, Organic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10370"",
+""description"": ""Clutch Disc Facing, Ceramic-Paddle"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 2","Friction Material Mismatch (Organic vs Ceramic-Paddle)"
+"P186","{
+      ""partId"": ""PART-10371"",
+""description"": ""Fuel Pump, In-Tank, 255 LPH"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10372"",
+""description"": ""Fuel Pump, In-Tank, 340 LPH"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 2","Flow Capacity Mismatch (255 LPH vs 340 LPH)"
+"P187","{
+      ""partId"": ""PART-10373"",
+""description"": ""Fuel Injector, 550cc/min"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10374"",
+""description"": ""Fuel Injector, 650cc/min"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 2","Flow Capacity Mismatch (550cc/min vs 650cc/min)"
+"P188","{
+      ""partId"": ""PART-10375"",
+""description"": ""Fuel Injector, Direct, 12g/s"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10376"",
+""description"": ""Fuel Injector, Direct, 15g/s"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 2","Flow Capacity Mismatch (12g/s vs 15g/s)"
+"P189","{
+      ""partId"": ""PART-10377"",
+""description"": ""Water Pump Impeller, 120 L/min"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10378"",
+""description"": ""Water Pump Impeller, 150 L/min"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 2","Flow Capacity Mismatch (120 L/min vs 150 L/min)"
+"P190","{
+      ""partId"": ""PART-10379"",
+""description"": ""Oil Pump, 30 L/min"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10380"",
+""description"": ""Oil Pump, 38 L/min"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 2","Flow Capacity Mismatch (30 L/min vs 38 L/min)"
+"P191","{
+      ""partId"": ""PART-10381"",
+""description"": ""Wiring Harness Connector, ECU, 6-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","{
+      ""partId"": ""PART-10382"",
+""description"": ""Wiring Harness Connector, ECU, 8-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","NON-MATCH","Bucket 2","Pin Count Mismatch (6-Pin vs 8-Pin)"
+"P192","{
+      ""partId"": ""PART-10383"",
+""description"": ""Wiring Harness Connector, Body, 10-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","{
+      ""partId"": ""PART-10384"",
+""description"": ""Wiring Harness Connector, Body, 12-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","NON-MATCH","Bucket 2","Pin Count Mismatch (10-Pin vs 12-Pin)"
+"P193","{
+      ""partId"": ""PART-10385"",
+""description"": ""Wiring Harness Connector, Engine, 4-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","{
+      ""partId"": ""PART-10386"",
+""description"": ""Wiring Harness Connector, Engine, 6-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","NON-MATCH","Bucket 2","Pin Count Mismatch (4-Pin vs 6-Pin)"
+"P194","{
+      ""partId"": ""PART-10387"",
+""description"": ""OBD Diagnostic Connector, 16-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","{
+      ""partId"": ""PART-10388"",
+""description"": ""OBD Diagnostic Connector, 12-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","NON-MATCH","Bucket 2","Pin Count Mismatch (16-Pin vs 12-Pin)"
+"P195","{
+      ""partId"": ""PART-10389"",
+""description"": ""Trailer Wiring Connector, 7-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","{
+      ""partId"": ""PART-10390"",
+""description"": ""Trailer Wiring Connector, 4-Pin"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","NON-MATCH","Bucket 2","Pin Count Mismatch (7-Pin vs 4-Pin)"
+"P196","{
+      ""partId"": ""PART-10391"",
+""description"": ""Shock Absorber, Rear, Gas-Charged"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10392"",
+""description"": ""Shock Absorber, Rear, Oil-Filled"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Damping Medium Mismatch (Gas-Charged vs Oil-Filled)"
+"P197","{
+      ""partId"": ""PART-10393"",
+""description"": ""Shock Absorber, Front, Gas-Charged"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10394"",
+""description"": ""Shock Absorber, Front, Oil-Filled"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Damping Medium Mismatch (Gas-Charged vs Oil-Filled)"
+"P198","{
+      ""partId"": ""PART-10395"",
+""description"": ""Strut Assembly, Sport, Gas-Charged"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10396"",
+""description"": ""Strut Assembly, Sport, Oil-Filled"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Damping Medium Mismatch (Gas-Charged vs Oil-Filled)"
+"P199","{
+      ""partId"": ""PART-10397"",
+""description"": ""Tailgate Gas Strut, Gas-Charged"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10398"",
+""description"": ""Tailgate Gas Strut, Spring-Loaded"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Damping Medium Mismatch (Gas-Charged vs Spring-Loaded)"
+"P200","{
+      ""partId"": ""PART-10399"",
+""description"": ""Hood Lift Support, Gas-Charged"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10400"",
+""description"": ""Hood Lift Support, Spring-Loaded"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 2","Damping Medium Mismatch (Gas-Charged vs Spring-Loaded)"
+"P201","{
+      ""partId"": ""PART-10401"",
+""description"": ""Turbocharger Assembly, 1.8L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10402"",
+""description"": ""Turbocharger Assembly, 2.0L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 2","Engine Displacement Compatibility Mismatch (1.8L Engine vs 2.0L Engine)"
+"P202","{
+      ""partId"": ""PART-10403"",
+""description"": ""Intake Manifold, 2.0L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10404"",
+""description"": ""Intake Manifold, 2.4L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 2","Engine Displacement Compatibility Mismatch (2.0L Engine vs 2.4L Engine)"
+"P203","{
+      ""partId"": ""PART-10405"",
+""description"": ""Exhaust Manifold, 1.6L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10406"",
+""description"": ""Exhaust Manifold, 1.8L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 2","Engine Displacement Compatibility Mismatch (1.6L Engine vs 1.8L Engine)"
+"P204","{
+      ""partId"": ""PART-10407"",
+""description"": ""Oil Cooler, 3.0L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10408"",
+""description"": ""Oil Cooler, 3.5L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 2","Engine Displacement Compatibility Mismatch (3.0L Engine vs 3.5L Engine)"
+"P205","{
+      ""partId"": ""PART-10409"",
+""description"": ""Intercooler Assembly, 1.4L Turbo"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10410"",
+""description"": ""Intercooler Assembly, 1.6L Turbo"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 2","Engine Displacement Compatibility Mismatch (1.4L Turbo vs 1.6L Turbo)"
+"P206","{
+      ""partId"": ""PART-10411"",
+""description"": ""Hex Nut, M10"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10412"",
+""description"": ""Hex Nut, M12"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 2","Thread Diameter Mismatch (M10 vs M12)"
+"P207","{
+      ""partId"": ""PART-10413"",
+""description"": ""Wheel Lug Nut, M12x1.5"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10414"",
+""description"": ""Wheel Lug Nut, M14x1.5"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 2","Thread Diameter Mismatch (M12x1.5 vs M14x1.5)"
+"P208","{
+      ""partId"": ""PART-10415"",
+""description"": ""Flange Nut, M8"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10416"",
+""description"": ""Flange Nut, M10"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 2","Thread Diameter Mismatch (M8 vs M10)"
+"P209","{
+      ""partId"": ""PART-10417"",
+""description"": ""Ball Joint Stud Nut, M14"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10418"",
+""description"": ""Ball Joint Stud Nut, M16"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 2","Thread Diameter Mismatch (M14 vs M16)"
+"P210","{
+      ""partId"": ""PART-10419"",
+""description"": ""Sway Bar End Link Nut, M10"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10420"",
+""description"": ""Sway Bar End Link Nut, M12"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 2","Thread Diameter Mismatch (M10 vs M12)"
+"P211","{
+      ""partId"": ""PART-10421"",
+""description"": ""Clutch Disc, 228mm, 21 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10422"",
+""description"": ""Clutch Disc, 228mm, 23 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 2","Spline Count Mismatch (21 Spline vs 23 Spline)"
+"P212","{
+      ""partId"": ""PART-10423"",
+""description"": ""CV Axle Shaft Stub, 27 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10424"",
+""description"": ""CV Axle Shaft Stub, 30 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 2","Spline Count Mismatch (27 Spline vs 30 Spline)"
+"P213","{
+      ""partId"": ""PART-10425"",
+""description"": ""Driveshaft Yoke, 32 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10426"",
+""description"": ""Driveshaft Yoke, 33 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 2","Spline Count Mismatch (32 Spline vs 33 Spline)"
+"P214","{
+      ""partId"": ""PART-10427"",
+""description"": ""Differential Output Shaft, 29 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10428"",
+""description"": ""Differential Output Shaft, 31 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 2","Spline Count Mismatch (29 Spline vs 31 Spline)"
+"P215","{
+      ""partId"": ""PART-10429"",
+""description"": ""Steering Shaft Coupler, 36 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10430"",
+""description"": ""Steering Shaft Coupler, 40 Spline"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 2","Spline Count Mismatch (36 Spline vs 40 Spline)"
+"P216","{
+      ""partId"": ""PART-10431"",
+""description"": ""Battery, AGM, 70Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10432"",
+""description"": ""Battery, AGM, 80Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 2","Battery Capacity Mismatch (70Ah vs 80Ah)"
+"P217","{
+      ""partId"": ""PART-10433"",
+""description"": ""Battery, Flooded, 45Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10434"",
+""description"": ""Battery, Flooded, 60Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 2","Battery Capacity Mismatch (45Ah vs 60Ah)"
+"P218","{
+      ""partId"": ""PART-10435"",
+""description"": ""Battery, EFB Start-Stop, 60Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10436"",
+""description"": ""Battery, EFB Start-Stop, 70Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 2","Battery Capacity Mismatch (60Ah vs 70Ah)"
+"P219","{
+      ""partId"": ""PART-10437"",
+""description"": ""Hybrid Auxiliary Battery, 12Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10438"",
+""description"": ""Hybrid Auxiliary Battery, 20Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 2","Battery Capacity Mismatch (12Ah vs 20Ah)"
+"P220","{
+      ""partId"": ""PART-10439"",
+""description"": ""Battery, AGM Deep-Cycle, 90Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10440"",
+""description"": ""Battery, AGM Deep-Cycle, 105Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 2","Battery Capacity Mismatch (90Ah vs 105Ah)"
+"P221","{
+      ""partId"": ""PART-10441"",
+""description"": ""Door Lock Actuator, LHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10442"",
+""description"": ""Door Lock Actuator, RHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 2","Vehicle Drive Configuration Mismatch (LHD Vehicle vs RHD Vehicle)"
+"P222","{
+      ""partId"": ""PART-10443"",
+""description"": ""Wiper Linkage Assembly, LHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10444"",
+""description"": ""Wiper Linkage Assembly, RHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 2","Vehicle Drive Configuration Mismatch (LHD Vehicle vs RHD Vehicle)"
+"P223","{
+      ""partId"": ""PART-10445"",
+""description"": ""Steering Column Assembly, LHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10446"",
+""description"": ""Steering Column Assembly, RHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 2","Vehicle Drive Configuration Mismatch (LHD Vehicle vs RHD Vehicle)"
+"P224","{
+      ""partId"": ""PART-10447"",
+""description"": ""Pedal Box Assembly, LHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10448"",
+""description"": ""Pedal Box Assembly, RHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 2","Vehicle Drive Configuration Mismatch (LHD Vehicle vs RHD Vehicle)"
+"P225","{
+      ""partId"": ""PART-10449"",
+""description"": ""Dash Panel Wiring Harness, LHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10450"",
+""description"": ""Dash Panel Wiring Harness, RHD Vehicle"",
+""sfc"": ""SFC-721"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 2","Vehicle Drive Configuration Mismatch (LHD Vehicle vs RHD Vehicle)"
+"P226","{
+      ""partId"": ""PART-10451"",
+""description"": ""Engine Oil Filter, 3/4-16 UNF Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","{
+      ""partId"": ""PART-10452"",
+""description"": ""Engine Oil Filter, M20x1.5 Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","NON-MATCH","Bucket 2","Thread Standard Mismatch (3/4-16 UNF Thread vs M20x1.5 Thread)"
+"P227","{
+      ""partId"": ""PART-10453"",
+""description"": ""Oil Drain Plug, 1/2-20 UNF Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","{
+      ""partId"": ""PART-10454"",
+""description"": ""Oil Drain Plug, M14x1.5 Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","NON-MATCH","Bucket 2","Thread Standard Mismatch (1/2-20 UNF Thread vs M14x1.5 Thread)"
+"P228","{
+      ""partId"": ""PART-10455"",
+""description"": ""Fuel Line Fitting, 1/4-18 NPT Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","{
+      ""partId"": ""PART-10456"",
+""description"": ""Fuel Line Fitting, M14x1.5 Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","NON-MATCH","Bucket 2","Thread Standard Mismatch (1/4-18 NPT Thread vs M14x1.5 Thread)"
+"P229","{
+      ""partId"": ""PART-10457"",
+""description"": ""Oil Pressure Sensor, 1/8-27 NPT Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","{
+      ""partId"": ""PART-10458"",
+""description"": ""Oil Pressure Sensor, M10x1.0 Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","NON-MATCH","Bucket 2","Thread Standard Mismatch (1/8-27 NPT Thread vs M10x1.0 Thread)"
+"P230","{
+      ""partId"": ""PART-10459"",
+""description"": ""Coolant Temp Sensor, 3/8-18 NPT Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","{
+      ""partId"": ""PART-10460"",
+""description"": ""Coolant Temp Sensor, M12x1.5 Thread"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","NON-MATCH","Bucket 2","Thread Standard Mismatch (3/8-18 NPT Thread vs M12x1.5 Thread)"
+"P231","{
+      ""partId"": ""PART-10461"",
+""description"": ""Airbag Module, Driver, Single-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10462"",
+""description"": ""Airbag Module, Driver, Dual-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 2","Deployment Stage Mismatch (Single-Stage vs Dual-Stage)"
+"P232","{
+      ""partId"": ""PART-10463"",
+""description"": ""Airbag Module, Passenger, Single-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10464"",
+""description"": ""Airbag Module, Passenger, Dual-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 2","Deployment Stage Mismatch (Single-Stage vs Dual-Stage)"
+"P233","{
+      ""partId"": ""PART-10465"",
+""description"": ""Side Curtain Airbag, Single-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10466"",
+""description"": ""Side Curtain Airbag, Dual-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 2","Deployment Stage Mismatch (Single-Stage vs Dual-Stage)"
+"P234","{
+      ""partId"": ""PART-10467"",
+""description"": ""Seat Belt Pretensioner, Pyrotechnic Single-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10468"",
+""description"": ""Seat Belt Pretensioner, Pyrotechnic Dual-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 2","Deployment Stage Mismatch (Pyrotechnic Single-Stage vs Pyrotechnic Dual-Stage)"
+"P235","{
+      ""partId"": ""PART-10469"",
+""description"": ""Knee Airbag Module, Single-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10470"",
+""description"": ""Knee Airbag Module, Dual-Stage"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 2","Deployment Stage Mismatch (Single-Stage vs Dual-Stage)"
+"P236","{
+      ""partId"": ""PART-10471"",
+""description"": ""TPMS Sensor Bracket, 17in Wheel"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10472"",
+""description"": ""TPMS Sensor Bracket, 18in Wheel"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Wheel Size Compatibility Mismatch (17in Wheel vs 18in Wheel)"
+"P237","{
+      ""partId"": ""PART-10473"",
+""description"": ""Wheel Center Cap, 17in Wheel"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10474"",
+""description"": ""Wheel Center Cap, 18in Wheel"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Wheel Size Compatibility Mismatch (17in Wheel vs 18in Wheel)"
+"P238","{
+      ""partId"": ""PART-10475"",
+""description"": ""Brake Rotor, Front, 17in Wheel Clearance"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10476"",
+""description"": ""Brake Rotor, Front, 18in Wheel Clearance"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Wheel Size Compatibility Mismatch (17in Wheel Clearance vs 18in Wheel Clearance)"
+"P239","{
+      ""partId"": ""PART-10477"",
+""description"": ""Wheel Spacer, 15mm"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10478"",
+""description"": ""Wheel Spacer, 20mm"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Wheel Size Compatibility Mismatch (15mm vs 20mm)"
+"P240","{
+      ""partId"": ""PART-10479"",
+""description"": ""Alloy Wheel, 5-Spoke, 17x7.5"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10480"",
+""description"": ""Alloy Wheel, 5-Spoke, 18x8.0"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Wheel Size Compatibility Mismatch (17x7.5 vs 18x8.0)"
+"P241","{
+      ""partId"": ""PART-10481"",
+""description"": ""TPMS Sensor, 315MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10482"",
+""description"": ""TPMS Sensor, 433MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Sensor Frequency Mismatch (315MHz vs 433MHz)"
+"P242","{
+      ""partId"": ""PART-10483"",
+""description"": ""Remote Key Fob Receiver, 315MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10484"",
+""description"": ""Remote Key Fob Receiver, 433MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Sensor Frequency Mismatch (315MHz vs 433MHz)"
+"P243","{
+      ""partId"": ""PART-10485"",
+""description"": ""Tire Pressure Transmitter, 315MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10486"",
+""description"": ""Tire Pressure Transmitter, 433MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Sensor Frequency Mismatch (315MHz vs 433MHz)"
+"P244","{
+      ""partId"": ""PART-10487"",
+""description"": ""Garage Door Remote Module, 315MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10488"",
+""description"": ""Garage Door Remote Module, 433MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Sensor Frequency Mismatch (315MHz vs 433MHz)"
+"P245","{
+      ""partId"": ""PART-10489"",
+""description"": ""Wireless Charging Pad Sensor, 315MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10490"",
+""description"": ""Wireless Charging Pad Sensor, 433MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 2","Sensor Frequency Mismatch (315MHz vs 433MHz)"
+"P246","{
+      ""partId"": ""PART-10491"",
+""description"": ""Rear Differential Assembly, 3.73 Ratio"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10492"",
+""description"": ""Rear Differential Assembly, 4.10 Ratio"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 2","Gear Ratio Mismatch (3.73 Ratio vs 4.10 Ratio)"
+"P247","{
+      ""partId"": ""PART-10493"",
+""description"": ""Front Differential Assembly, 3.55 Ratio"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10494"",
+""description"": ""Front Differential Assembly, 3.73 Ratio"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 2","Gear Ratio Mismatch (3.55 Ratio vs 3.73 Ratio)"
+"P248","{
+      ""partId"": ""PART-10495"",
+""description"": ""Transfer Case Assembly, Low Range 2.72"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10496"",
+""description"": ""Transfer Case Assembly, Low Range 2.48"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 2","Gear Ratio Mismatch (Low Range 2.72 vs Low Range 2.48)"
+"P249","{
+      ""partId"": ""PART-10497"",
+""description"": ""Ring and Pinion Set, 3.90 Ratio"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10498"",
+""description"": ""Ring and Pinion Set, 4.30 Ratio"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 2","Gear Ratio Mismatch (3.90 Ratio vs 4.30 Ratio)"
+"P250","{
+      ""partId"": ""PART-10499"",
+""description"": ""Final Drive Unit, 3.42 Ratio"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10500"",
+""description"": ""Final Drive Unit, 3.73 Ratio"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 2","Gear Ratio Mismatch (3.42 Ratio vs 3.73 Ratio)"
+"P251","{
+      ""partId"": ""PART-10501"",
+""description"": ""Pump Assy, Water"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10502"",
+""description"": ""Coolant Delivery Module"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Synonym Substitution"
+"P252","{
+      ""partId"": ""PART-10503"",
+""description"": ""O-Ring, Fuel Rail, Viton"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10504"",
+""description"": ""Toroidal Seal, Fuel Rail"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","MATCH","Bucket 3","Synonym Substitution"
+"P253","{
+      ""partId"": ""PART-10505"",
+""description"": ""Knock Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10506"",
+""description"": ""Detonation Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","MATCH","Bucket 3","Synonym Substitution"
+"P254","{
+      ""partId"": ""PART-10507"",
+""description"": ""Purge Valve, EVAP System"",
+""sfc"": ""SFC-421"",
+""path"": ""Engine/Emissions""
+    }","{
+      ""partId"": ""PART-10508"",
+""description"": ""Canister Vent Solenoid"",
+""sfc"": ""SFC-421"",
+""path"": ""Engine/Emissions""
+    }","MATCH","Bucket 3","Synonym Substitution"
+"P255","{
+      ""partId"": ""PART-10509"",
+""description"": ""Blower Motor, HVAC"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10510"",
+""description"": ""Cabin Ventilation Fan Motor"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","MATCH","Bucket 3","Synonym Substitution"
+"P256","{
+      ""partId"": ""PART-10511"",
+""description"": ""ECU, Powertrain"",
+""sfc"": ""SFC-490"",
+""path"": ""Electrical/Control Units""
+    }","{
+      ""partId"": ""PART-10512"",
+""description"": ""Engine Control Module"",
+""sfc"": ""SFC-490"",
+""path"": ""Electrical/Control Units""
+    }","MATCH","Bucket 3","Abbreviation Expansion"
+"P257","{
+      ""partId"": ""PART-10513"",
+""description"": ""MAF Sensor Assy"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","{
+      ""partId"": ""PART-10514"",
+""description"": ""Mass Air Flow Sensor"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","MATCH","Bucket 3","Abbreviation Expansion"
+"P258","{
+      ""partId"": ""PART-10515"",
+""description"": ""CKP Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10516"",
+""description"": ""Crankshaft Position Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","MATCH","Bucket 3","Abbreviation Expansion"
+"P259","{
+      ""partId"": ""PART-10517"",
+""description"": ""TPMS Sensor, 433MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10518"",
+""description"": ""Tire Pressure Monitoring System Sensor, 433MHz"",
+""sfc"": ""SFC-337"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 3","Abbreviation Expansion"
+"P260","{
+      ""partId"": ""PART-10519"",
+""description"": ""SAS Module"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10520"",
+""description"": ""Steering Angle Sensor Module"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 3","Abbreviation Expansion"
+"P261","{
+      ""partId"": ""PART-10521"",
+""description"": ""Windshield Washer Reservoir, 4.5L"",
+""sfc"": ""SFC-509"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10522"",
+""description"": ""Wischwasserbehälter, 4.5L"",
+""sfc"": ""SFC-509"",
+""path"": ""Exterior/Wipers""
+    }","MATCH","Bucket 3","Cross-Language Terminology (German)"
+"P262","{
+      ""partId"": ""PART-10523"",
+""description"": ""Muffler, Rear"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","{
+      ""partId"": ""PART-10524"",
+""description"": ""Schalldämpfer, Hinten"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Rear""
+    }","MATCH","Bucket 3","Cross-Language Terminology (German)"
+"P263","{
+      ""partId"": ""PART-10525"",
+""description"": ""Wheel Hub Bearing Unit, Front Left"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10526"",
+""description"": ""Radlagereinheit, Vorne Links"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 3","Cross-Language Terminology (German)"
+"P264","{
+      ""partId"": ""PART-10527"",
+""description"": ""Radiator Assembly, Aluminum"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10528"",
+""description"": ""Motorkühler, Aluminium"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Cross-Language Terminology (German)"
+"P265","{
+      ""partId"": ""PART-10529"",
+""description"": ""Rack and Pinion Steering Gear"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10530"",
+""description"": ""Zahnstangenlenkung"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 3","Cross-Language Terminology (German)"
+"P266","{
+      ""partId"": ""PART-10531"",
+""description"": ""Ignition Lock Cylinder"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10532"",
+""description"": ""Barillet de Contact"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","MATCH","Bucket 3","Cross-Language Terminology (French)"
+"P267","{
+      ""partId"": ""PART-10533"",
+""description"": ""Airflow Resonator, Intake"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","{
+      ""partId"": ""PART-10534"",
+""description"": ""Résonateur d'Admission d'Air"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","MATCH","Bucket 3","Cross-Language Terminology (French)"
+"P268","{
+      ""partId"": ""PART-10535"",
+""description"": ""Starter Motor Assembly, 1.4kW"",
+""sfc"": ""SFC-455"",
+""path"": ""Electrical/Starting""
+    }","{
+      ""partId"": ""PART-10536"",
+""description"": ""Démarreur, 1.4kW"",
+""sfc"": ""SFC-455"",
+""path"": ""Electrical/Starting""
+    }","MATCH","Bucket 3","Cross-Language Terminology (French)"
+"P269","{
+      ""partId"": ""PART-10537"",
+""description"": ""Windshield Wiper Blade, Front"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10538"",
+""description"": ""Balai d'Essuie-Glace, Avant"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","MATCH","Bucket 3","Cross-Language Terminology (French)"
+"P270","{
+      ""partId"": ""PART-10539"",
+""description"": ""Headlamp Assembly, LH"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10540"",
+""description"": ""Projecteur Avant, Gauche"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 3","Cross-Language Terminology (French)"
+"P271","{
+      ""partId"": ""PART-10541"",
+""description"": ""Brake Pad Set, Front"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10542"",
+""description"": ""Juego de Pastillas de Freno, Delantero"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Spanish)"
+"P272","{
+      ""partId"": ""PART-10543"",
+""description"": ""Water Pump Assembly"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10544"",
+""description"": ""Bomba de Agua"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Spanish)"
+"P273","{
+      ""partId"": ""PART-10545"",
+""description"": ""Fuel Filler Cap Assembly"",
+""sfc"": ""SFC-818"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10546"",
+""description"": ""Tapón de Combustible"",
+""sfc"": ""SFC-818"",
+""path"": ""Engine/Fuel System""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Spanish)"
+"P274","{
+      ""partId"": ""PART-10547"",
+""description"": ""Side Mirror Assembly, Left"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","{
+      ""partId"": ""PART-10548"",
+""description"": ""Espejo Retrovisor, Izquierdo"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Spanish)"
+"P275","{
+      ""partId"": ""PART-10549"",
+""description"": ""Battery, AGM, 70Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10550"",
+""description"": ""Batería, AGM, 70Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Spanish)"
+"P276","{
+      ""partId"": ""PART-10551"",
+""description"": ""ECU, Powertrain"",
+""sfc"": ""SFC-490"",
+""path"": ""Electrical/Control Units""
+    }","{
+      ""partId"": ""PART-10552"",
+""description"": ""BOSCH-ME17.9.21, Engine Control Unit"",
+""sfc"": ""SFC-490"",
+""path"": ""Electrical/Control Units""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Bosch)"
+"P277","{
+      ""partId"": ""PART-10553"",
+""description"": ""Mass Air Flow Sensor"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","{
+      ""partId"": ""PART-10554"",
+""description"": ""BOSCH-0280218067, Air Mass Meter"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Bosch)"
+"P278","{
+      ""partId"": ""PART-10555"",
+""description"": ""Fuel Injector Assy"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10556"",
+""description"": ""BOSCH-0261500147, Injection Valve"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Bosch)"
+"P279","{
+      ""partId"": ""PART-10557"",
+""description"": ""Ignition Coil Pack"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10558"",
+""description"": ""BOSCH-0221604115, Ignition Coil"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Bosch)"
+"P280","{
+      ""partId"": ""PART-10559"",
+""description"": ""Wiper Motor Assembly"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10560"",
+""description"": ""BOSCH-0390241461, Wiper Drive Unit"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Bosch)"
+"P281","{
+      ""partId"": ""PART-10561"",
+""description"": ""Alternator Assembly, 150A"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","{
+      ""partId"": ""PART-10562"",
+""description"": ""DENSO-104210-5040, Generator Unit"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Denso)"
+"P282","{
+      ""partId"": ""PART-10563"",
+""description"": ""Blower Motor, HVAC"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10564"",
+""description"": ""DENSO-194000-1811, Ventilation Fan"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Denso)"
+"P283","{
+      ""partId"": ""PART-10565"",
+""description"": ""Water Pump Assembly"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10566"",
+""description"": ""DENSO-16100-XY3, Coolant Circulation Unit"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Denso)"
+"P284","{
+      ""partId"": ""PART-10567"",
+""description"": ""Spark Plug, Iridium"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10568"",
+""description"": ""DENSO-SK20HR11, Iridium Power Plug"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Denso)"
+"P285","{
+      ""partId"": ""PART-10569"",
+""description"": ""A/C Compressor Assembly"",
+""sfc"": ""SFC-908"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10570"",
+""description"": ""DENSO-471-1361, Refrigerant Compressor"",
+""sfc"": ""SFC-908"",
+""path"": ""HVAC/Climate Control""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Denso)"
+"P286","{
+      ""partId"": ""PART-10571"",
+""description"": ""HVAC Control Head, Digital"",
+""sfc"": ""SFC-907"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10572"",
+""description"": ""VDO-A2C59512248, Climate Panel"",
+""sfc"": ""SFC-907"",
+""path"": ""HVAC/Climate Control""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Continental/VDO)"
+"P287","{
+      ""partId"": ""PART-10573"",
+""description"": ""Instrument Cluster Assembly"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","{
+      ""partId"": ""PART-10574"",
+""description"": ""CONTINENTAL-A2C1234567, Combi Instrument"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Continental/VDO)"
+"P288","{
+      ""partId"": ""PART-10575"",
+""description"": ""Fuel Level Sending Unit"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10576"",
+""description"": ""VDO-228-011-002-013Z, Level Transmitter"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Continental/VDO)"
+"P289","{
+      ""partId"": ""PART-10577"",
+""description"": ""Boost Pressure Sensor"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10578"",
+""description"": ""CONTINENTAL-03L906051B, Charge Pressure Sensor"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Continental/VDO)"
+"P290","{
+      ""partId"": ""PART-10579"",
+""description"": ""Coolant Temperature Sensor"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10580"",
+""description"": ""VDO-323-802-001-004D, Temp Transmitter"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs Continental/VDO)"
+"P291","{
+      ""partId"": ""PART-10581"",
+""description"": ""Steering Wheel Angle Sensor"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10582"",
+""description"": ""ZF-6Q0959654, SAS Unit"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs ZF/TRW)"
+"P292","{
+      ""partId"": ""PART-10583"",
+""description"": ""Rack and Pinion Steering Gear"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10584"",
+""description"": ""TRW-JRP1055, Steering Gear Assembly"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs ZF/TRW)"
+"P293","{
+      ""partId"": ""PART-10585"",
+""description"": ""Shock Absorber, Front"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10586"",
+""description"": ""ZF-SACHS-313797, Damper Unit"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs ZF/TRW)"
+"P294","{
+      ""partId"": ""PART-10587"",
+""description"": ""Brake Master Cylinder"",
+""sfc"": ""SFC-333"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10588"",
+""description"": ""TRW-PMK123, Hydraulic Master Unit"",
+""sfc"": ""SFC-333"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs ZF/TRW)"
+"P295","{
+      ""partId"": ""PART-10589"",
+""description"": ""Airbag Module, Driver"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10590"",
+""description"": ""TRW-84306512, Restraint Module"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs ZF/TRW)"
+"P296","{
+      ""partId"": ""PART-10591"",
+""description"": ""Wheel Hub Bearing Unit, Front Left"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10592"",
+""description"": ""SKF-VKBA3548, Hub Bearing Kit"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs SKF/NSK Bearings)"
+"P297","{
+      ""partId"": ""PART-10593"",
+""description"": ""Alternator Bearing"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","{
+      ""partId"": ""PART-10594"",
+""description"": ""NSK-6203DDU, Ball Bearing"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs SKF/NSK Bearings)"
+"P298","{
+      ""partId"": ""PART-10595"",
+""description"": ""Idler Pulley, Accessory Belt"",
+""sfc"": ""SFC-625"",
+""path"": ""Engine/Accessory Drive""
+    }","{
+      ""partId"": ""PART-10596"",
+""description"": ""SKF-VKM36021, Tensioner Pulley"",
+""sfc"": ""SFC-625"",
+""path"": ""Engine/Accessory Drive""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs SKF/NSK Bearings)"
+"P299","{
+      ""partId"": ""PART-10597"",
+""description"": ""Transmission Input Shaft Bearing"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10598"",
+""description"": ""NSK-HR30206J, Taper Roller Bearing"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs SKF/NSK Bearings)"
+"P300","{
+      ""partId"": ""PART-10599"",
+""description"": ""Water Pump Bearing"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10600"",
+""description"": ""SKF-VKPC81620, Pump Bearing Unit"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Manufacturer Mismatch (OEM vs SKF/NSK Bearings)"
+"P301","{
+      ""partId"": ""PART-10601"",
+""description"": ""Hood Latch Assembly"",
+""sfc"": ""SFC-727"",
+""path"": ""Body/Front""
+    }","{
+      ""partId"": ""PART-10602"",
+""description"": ""Bonnet Catch Assembly"",
+""sfc"": ""SFC-727"",
+""path"": ""Body/Front""
+    }","MATCH","Bucket 3","Regional Terminology (US vs UK)"
+"P302","{
+      ""partId"": ""PART-10603"",
+""description"": ""Trunk Lid Hinge, Left"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","{
+      ""partId"": ""PART-10604"",
+""description"": ""Boot Lid Hinge, Left"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","MATCH","Bucket 3","Regional Terminology (US vs UK)"
+"P303","{
+      ""partId"": ""PART-10605"",
+""description"": ""Windshield Wiper Motor"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10606"",
+""description"": ""Windscreen Wiper Motor"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","MATCH","Bucket 3","Regional Terminology (US vs UK)"
+"P304","{
+      ""partId"": ""PART-10607"",
+""description"": ""Fuel Filler Cap Assembly"",
+""sfc"": ""SFC-818"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10608"",
+""description"": ""Petrol Cap Assembly"",
+""sfc"": ""SFC-818"",
+""path"": ""Engine/Fuel System""
+    }","MATCH","Bucket 3","Regional Terminology (US vs UK)"
+"P305","{
+      ""partId"": ""PART-10609"",
+""description"": ""Turn Signal Lamp, Front"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10610"",
+""description"": ""Indicator Lamp, Front"",
+""sfc"": ""SFC-506"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 3","Regional Terminology (US vs UK)"
+"P306","{
+      ""partId"": ""PART-10611"",
+""description"": ""EGR Valve, Electronic"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","{
+      ""partId"": ""PART-10612"",
+""description"": ""Exhaust Gas Recirculation Actuator"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","MATCH","Bucket 3","Functional Description vs Part Name"
+"P307","{
+      ""partId"": ""PART-10613"",
+""description"": ""Wheel Speed Sensor, ABS, Front"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10614"",
+""description"": ""ABS Impulse Ring Pickup, Front"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Functional Description vs Part Name"
+"P308","{
+      ""partId"": ""PART-10615"",
+""description"": ""Turbocharger, 1.8L Engine"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10616"",
+""description"": ""Forced Induction Unit, 1.8L"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","MATCH","Bucket 3","Functional Description vs Part Name"
+"P309","{
+      ""partId"": ""PART-10617"",
+""description"": ""Serpentine Belt, Multi-V, 6PK1750"",
+""sfc"": ""SFC-625"",
+""path"": ""Engine/Accessory Drive""
+    }","{
+      ""partId"": ""PART-10618"",
+""description"": ""Accessory Drive Belt, Ribbed, 6PK1750"",
+""sfc"": ""SFC-625"",
+""path"": ""Engine/Accessory Drive""
+    }","MATCH","Bucket 3","Functional Description vs Part Name"
+"P310","{
+      ""partId"": ""PART-10619"",
+""description"": ""Brake Fluid Reservoir Cap"",
+""sfc"": ""SFC-333"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10620"",
+""description"": ""Cap, Master Cylinder Reservoir"",
+""sfc"": ""SFC-333"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Functional Description vs Part Name"
+"P311","{
+      ""partId"": ""PART-10621"",
+""description"": ""Front Bumper Assembly"",
+""sfc"": ""SFC-201"",
+""path"": ""Exterior/Front""
+    }","{
+      ""partId"": ""PART-10622"",
+""description"": ""Front Bumper Assy"",
+""sfc"": ""SFC-201"",
+""path"": ""Exterior/Front""
+    }","MATCH","Bucket 3","Jargon / Abbreviation Style"
+"P312","{
+      ""partId"": ""PART-10623"",
+""description"": ""Wheel Speed Sensor Assembly"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10624"",
+""description"": ""Whl Spd Sensor Assy"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Jargon / Abbreviation Style"
+"P313","{
+      ""partId"": ""PART-10625"",
+""description"": ""Engine Control Module Assembly"",
+""sfc"": ""SFC-490"",
+""path"": ""Electrical/Control Units""
+    }","{
+      ""partId"": ""PART-10626"",
+""description"": ""Eng Ctrl Mod Assy"",
+""sfc"": ""SFC-490"",
+""path"": ""Electrical/Control Units""
+    }","MATCH","Bucket 3","Jargon / Abbreviation Style"
+"P314","{
+      ""partId"": ""PART-10627"",
+""description"": ""Left Hand Drive Steering Column"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10628"",
+""description"": ""LHD Steering Col Assy"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 3","Jargon / Abbreviation Style"
+"P315","{
+      ""partId"": ""PART-10629"",
+""description"": ""Heating Ventilation Air Conditioning Module"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10630"",
+""description"": ""HVAC Module Assy"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","MATCH","Bucket 3","Jargon / Abbreviation Style"
+"P316","{
+      ""partId"": ""PART-10631"",
+""description"": ""Clutch Disc Assembly"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10632"",
+""description"": ""Disco Frizione"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Italian)"
+"P317","{
+      ""partId"": ""PART-10633"",
+""description"": ""Radiator Hose, Upper"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10634"",
+""description"": ""Manicotto Radiatore, Superiore"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Italian)"
+"P318","{
+      ""partId"": ""PART-10635"",
+""description"": ""Timing Belt Kit"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10636"",
+""description"": ""Kit Cinghia Distribuzione"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Italian)"
+"P319","{
+      ""partId"": ""PART-10637"",
+""description"": ""Shock Absorber, Front Left"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10638"",
+""description"": ""Ammortizzatore, Anteriore Sinistro"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Italian)"
+"P320","{
+      ""partId"": ""PART-10639"",
+""description"": ""Fuel Pump, In-Tank"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10640"",
+""description"": ""Pompa Carburante, Serbatoio"",
+""sfc"": ""SFC-817"",
+""path"": ""Engine/Fuel System""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Italian)"
+"P321","{
+      ""partId"": ""PART-10641"",
+""description"": ""Spark Plug, Iridium"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10642"",
+""description"": ""Vela de Ignição, Irídio"",
+""sfc"": ""SFC-417"",
+""path"": ""Engine/Ignition""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Portuguese)"
+"P322","{
+      ""partId"": ""PART-10643"",
+""description"": ""Brake Rotor, Front, Vented"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10644"",
+""description"": ""Disco de Freio, Dianteiro, Ventilado"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Portuguese)"
+"P323","{
+      ""partId"": ""PART-10645"",
+""description"": ""Air Filter Element"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","{
+      ""partId"": ""PART-10646"",
+""description"": ""Elemento do Filtro de Ar"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Portuguese)"
+"P324","{
+      ""partId"": ""PART-10647"",
+""description"": ""Battery Terminal Clamp"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10648"",
+""description"": ""Terminal de Bateria"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Portuguese)"
+"P325","{
+      ""partId"": ""PART-10649"",
+""description"": ""Rear View Mirror, Power Fold"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","{
+      ""partId"": ""PART-10650"",
+""description"": ""Espelho Retrovisor, Retrátil Elétrico"",
+""sfc"": ""SFC-710"",
+""path"": ""Interior/Mirrors""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Portuguese)"
+"P326","{
+      ""partId"": ""PART-10651"",
+""description"": ""Bracket, Engine Mount, Right"",
+""sfc"": ""SFC-620"",
+""path"": ""Engine/Mounting""
+    }","{
+      ""partId"": ""PART-10652"",
+""description"": ""Right Side Engine Mounting Bracket"",
+""sfc"": ""SFC-620"",
+""path"": ""Engine/Mounting""
+    }","MATCH","Bucket 3","Terminology Reordering + Synonym"
+"P327","{
+      ""partId"": ""PART-10653"",
+""description"": ""Cover, Timing Belt, Upper"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10654"",
+""description"": ""Upper Timing Belt Cover Panel"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","MATCH","Bucket 3","Terminology Reordering + Synonym"
+"P328","{
+      ""partId"": ""PART-10655"",
+""description"": ""Sensor, Oxygen, Downstream"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Exhaust""
+    }","{
+      ""partId"": ""PART-10656"",
+""description"": ""Downstream O2 Detector Unit"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Exhaust""
+    }","MATCH","Bucket 3","Terminology Reordering + Synonym"
+"P329","{
+      ""partId"": ""PART-10657"",
+""description"": ""Switch, Brake Light"",
+""sfc"": ""SFC-333"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10658"",
+""description"": ""Stop Lamp Activation Switch"",
+""sfc"": ""SFC-333"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Terminology Reordering + Synonym"
+"P330","{
+      ""partId"": ""PART-10659"",
+""description"": ""Valve, Idle Air Control"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","{
+      ""partId"": ""PART-10660"",
+""description"": ""Idle Speed Regulator Valve"",
+""sfc"": ""SFC-418"",
+""path"": ""Engine/Air Intake""
+    }","MATCH","Bucket 3","Terminology Reordering + Synonym"
+"P331","{
+      ""partId"": ""PART-10661"",
+""description"": ""Long-Life Coolant, Ethylene Glycol"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10662"",
+""description"": ""Zerex G-05 Antifreeze"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Generic Description vs Brand Trade Name"
+"P332","{
+      ""partId"": ""PART-10663"",
+""description"": ""Fully Synthetic Engine Oil, 5W-30"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","{
+      ""partId"": ""PART-10664"",
+""description"": ""Mobil 1 5W-30 Motor Oil"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","MATCH","Bucket 3","Generic Description vs Brand Trade Name"
+"P333","{
+      ""partId"": ""PART-10665"",
+""description"": ""Dielectric Grease, Silicone"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","{
+      ""partId"": ""PART-10666"",
+""description"": ""Permatex Dielectric Tune-Up Grease"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","MATCH","Bucket 3","Generic Description vs Brand Trade Name"
+"P334","{
+      ""partId"": ""PART-10667"",
+""description"": ""Threadlocking Compound, Medium Strength"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","{
+      ""partId"": ""PART-10668"",
+""description"": ""Loctite 243 Threadlocker"",
+""sfc"": ""SFC-990"",
+""path"": ""Fasteners/Engine""
+    }","MATCH","Bucket 3","Generic Description vs Brand Trade Name"
+"P335","{
+      ""partId"": ""PART-10669"",
+""description"": ""RTV Silicone Sealant, High Temp"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10670"",
+""description"": ""Permatex Ultra Copper Gasket Maker"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Generic Description vs Brand Trade Name"
+"P336","{
+      ""partId"": ""PART-10671"",
+""description"": ""Brake Pad Set, Front, Ceramic"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10672"",
+""description"": ""AKEBONO-ACT785, Ceramic Pad Set"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Supplier Code Substitution (Aftermarket vs OEM)"
+"P337","{
+      ""partId"": ""PART-10673"",
+""description"": ""Serpentine Belt, 6PK1750"",
+""sfc"": ""SFC-625"",
+""path"": ""Engine/Accessory Drive""
+    }","{
+      ""partId"": ""PART-10674"",
+""description"": ""GATES-6PK1750, Micro-V Belt"",
+""sfc"": ""SFC-625"",
+""path"": ""Engine/Accessory Drive""
+    }","MATCH","Bucket 3","Supplier Code Substitution (Aftermarket vs OEM)"
+"P338","{
+      ""partId"": ""PART-10675"",
+""description"": ""Oil Filter, Spin-On"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","{
+      ""partId"": ""PART-10676"",
+""description"": ""MANN-W712/75, Filter Element"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","MATCH","Bucket 3","Supplier Code Substitution (Aftermarket vs OEM)"
+"P339","{
+      ""partId"": ""PART-10677"",
+""description"": ""Cabin Air Filter Element"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","{
+      ""partId"": ""PART-10678"",
+""description"": ""MAHLE-LA401, Pollen Filter"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","MATCH","Bucket 3","Supplier Code Substitution (Aftermarket vs OEM)"
+"P340","{
+      ""partId"": ""PART-10679"",
+""description"": ""Timing Belt Kit with Water Pump"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10680"",
+""description"": ""GATES-TCKWP329, Timing Component Kit"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","MATCH","Bucket 3","Supplier Code Substitution (Aftermarket vs OEM)"
+"P341","{
+      ""partId"": ""PART-10681"",
+""description"": ""Retainer Clip, Wiring Harness"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","{
+      ""partId"": ""PART-10682"",
+""description"": ""Wire Harness Fastening Clip"",
+""sfc"": ""SFC-470"",
+""path"": ""Electrical/Harness""
+    }","MATCH","Bucket 3","Functional Synonym (Different Verb Root)"
+"P342","{
+      ""partId"": ""PART-10683"",
+""description"": ""Locking Fuel Cap"",
+""sfc"": ""SFC-818"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10684"",
+""description"": ""Anti-Theft Fuel Filler Cap"",
+""sfc"": ""SFC-818"",
+""path"": ""Engine/Fuel System""
+    }","MATCH","Bucket 3","Functional Synonym (Different Verb Root)"
+"P343","{
+      ""partId"": ""PART-10685"",
+""description"": ""Anti-Roll Bar, Front"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10686"",
+""description"": ""Stabilizer Bar, Front"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 3","Functional Synonym (Different Verb Root)"
+"P344","{
+      ""partId"": ""PART-10687"",
+""description"": ""Coasting Clutch, Freewheel"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10688"",
+""description"": ""One-Way Overrunning Clutch"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","MATCH","Bucket 3","Functional Synonym (Different Verb Root)"
+"P345","{
+      ""partId"": ""PART-10689"",
+""description"": ""Damper Pulley, Crankshaft"",
+""sfc"": ""SFC-620"",
+""path"": ""Engine/Mounting""
+    }","{
+      ""partId"": ""PART-10690"",
+""description"": ""Harmonic Balancer Assembly"",
+""sfc"": ""SFC-620"",
+""path"": ""Engine/Mounting""
+    }","MATCH","Bucket 3","Functional Synonym (Different Verb Root)"
+"P346","{
+      ""partId"": ""PART-10691"",
+""description"": ""SFC-1128-A Component"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10692"",
+""description"": ""Brake Rotor, Front, Vented, 300mm"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Numeric Code vs Descriptive Name"
+"P347","{
+      ""partId"": ""PART-10693"",
+""description"": ""SFC-2245-B Component"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10694"",
+""description"": ""Ignition Coil Pack, Cyl 2"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","MATCH","Bucket 3","Numeric Code vs Descriptive Name"
+"P348","{
+      ""partId"": ""PART-10695"",
+""description"": ""SFC-3392-C Component"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10696"",
+""description"": ""Headlamp Assembly, RH, LED"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 3","Numeric Code vs Descriptive Name"
+"P349","{
+      ""partId"": ""PART-10697"",
+""description"": ""SFC-4471-D Component"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10698"",
+""description"": ""Radiator Assembly, Aluminum, 2-Row"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Numeric Code vs Descriptive Name"
+"P350","{
+      ""partId"": ""PART-10699"",
+""description"": ""SFC-5583-E Component"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10700"",
+""description"": ""Coil Spring, Front, Progressive Rate"",
+""sfc"": ""SFC-355"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 3","Numeric Code vs Descriptive Name"
+"P351","{
+      ""partId"": ""PART-10701"",
+""description"": ""Door Handle, Outer, FL"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10702"",
+""description"": ""Door Handle, Outer, Front Left"",
+""sfc"": ""SFC-720"",
+""path"": ""Body/Doors""
+    }","MATCH","Bucket 3","Abbreviated Position Codes vs Spelled Out"
+"P352","{
+      ""partId"": ""PART-10703"",
+""description"": ""Wheel Speed Sensor, RR"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10704"",
+""description"": ""Wheel Speed Sensor, Rear Right"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Abbreviated Position Codes vs Spelled Out"
+"P353","{
+      ""partId"": ""PART-10705"",
+""description"": ""Headlamp Assy, DRV"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10706"",
+""description"": ""Headlamp Assembly, Driver Side"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","MATCH","Bucket 3","Abbreviated Position Codes vs Spelled Out"
+"P354","{
+      ""partId"": ""PART-10707"",
+""description"": ""Shock Absorber, FR"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10708"",
+""description"": ""Shock Absorber, Front Right"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 3","Abbreviated Position Codes vs Spelled Out"
+"P355","{
+      ""partId"": ""PART-10709"",
+""description"": ""Sway Bar Link, PASS"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10710"",
+""description"": ""Sway Bar Link, Passenger Side"",
+""sfc"": ""SFC-358"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 3","Abbreviated Position Codes vs Spelled Out"
+"P356","{
+      ""partId"": ""PART-10711"",
+""description"": ""MQB-A1 Front Subframe Assembly"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10712"",
+""description"": ""Front Subframe Crossmember, Compact Platform"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 3","Model-Year Platform Code vs Plain Description"
+"P357","{
+      ""partId"": ""PART-10713"",
+""description"": ""CD6 Platform Rear Knuckle"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10714"",
+""description"": ""Rear Steering Knuckle, Midsize Platform"",
+""sfc"": ""SFC-359"",
+""path"": ""Chassis/Suspension""
+    }","MATCH","Bucket 3","Model-Year Platform Code vs Plain Description"
+"P358","{
+      ""partId"": ""PART-10715"",
+""description"": ""D-Segment Cooling Module"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10716"",
+""description"": ""Full-Size Sedan Radiator/Condenser Module"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Model-Year Platform Code vs Plain Description"
+"P359","{
+      ""partId"": ""PART-10717"",
+""description"": ""BEV3 Battery Pack Enclosure"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10718"",
+""description"": ""EV Traction Battery Housing, Skateboard Platform"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","MATCH","Bucket 3","Model-Year Platform Code vs Plain Description"
+"P360","{
+      ""partId"": ""PART-10719"",
+""description"": ""PPE Rear Drive Unit"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10720"",
+""description"": ""Electric Rear Axle Drive Module"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","MATCH","Bucket 3","Model-Year Platform Code vs Plain Description"
+"P361","{
+      ""partId"": ""PART-10721"",
+""description"": ""BRKT, ENG MT, RH"",
+""sfc"": ""SFC-620"",
+""path"": ""Engine/Mounting""
+    }","{
+      ""partId"": ""PART-10722"",
+""description"": ""Bracket, Engine Mount, Right Hand"",
+""sfc"": ""SFC-620"",
+""path"": ""Engine/Mounting""
+    }","MATCH","Bucket 3","Engineering Drawing Shorthand vs Full Name"
+"P362","{
+      ""partId"": ""PART-10723"",
+""description"": ""SEAL, CRANK, RR"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","{
+      ""partId"": ""PART-10724"",
+""description"": ""Seal, Crankshaft, Rear"",
+""sfc"": ""SFC-627"",
+""path"": ""Engine/Lubrication""
+    }","MATCH","Bucket 3","Engineering Drawing Shorthand vs Full Name"
+"P363","{
+      ""partId"": ""PART-10725"",
+""description"": ""HOSE, RAD, UPR"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10726"",
+""description"": ""Hose, Radiator, Upper"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Engineering Drawing Shorthand vs Full Name"
+"P364","{
+      ""partId"": ""PART-10727"",
+""description"": ""SNSR, O2, U/S"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Exhaust""
+    }","{
+      ""partId"": ""PART-10728"",
+""description"": ""Sensor, Oxygen, Upstream"",
+""sfc"": ""SFC-411"",
+""path"": ""Engine/Exhaust""
+    }","MATCH","Bucket 3","Engineering Drawing Shorthand vs Full Name"
+"P365","{
+      ""partId"": ""PART-10729"",
+""description"": ""MOD, BCM"",
+""sfc"": ""SFC-490"",
+""path"": ""Electrical/Control Units""
+    }","{
+      ""partId"": ""PART-10730"",
+""description"": ""Module, Body Control"",
+""sfc"": ""SFC-490"",
+""path"": ""Electrical/Control Units""
+    }","MATCH","Bucket 3","Engineering Drawing Shorthand vs Full Name"
+"P366","{
+      ""partId"": ""PART-10731"",
+""description"": ""Water Pump Assembly"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10732"",
+""description"": ""Waterpomp, Motor"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Dutch)"
+"P367","{
+      ""partId"": ""PART-10733"",
+""description"": ""Brake Pad Set, Front"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10734"",
+""description"": ""Remblokkenset, Voor"",
+""sfc"": ""SFC-332"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Dutch)"
+"P368","{
+      ""partId"": ""PART-10735"",
+""description"": ""Alternator Assembly, 150A"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","{
+      ""partId"": ""PART-10736"",
+""description"": ""Dynamo, 150A"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Dutch)"
+"P369","{
+      ""partId"": ""PART-10737"",
+""description"": ""Windshield Wiper Blade, Front"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10738"",
+""description"": ""Ruitenwisserblad, Voor"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Dutch)"
+"P370","{
+      ""partId"": ""PART-10739"",
+""description"": ""Battery, AGM, 70Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10740"",
+""description"": ""Accu, AGM, 70Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","MATCH","Bucket 3","Cross-Language Terminology (Dutch)"
+"P371","{
+      ""partId"": ""PART-10741"",
+""description"": ""Brake Caliper Assembly, Front Left"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10742"",
+""description"": ""Brake Caliper Assembly, Front Left (Supersedes Rev A)"",
+""sfc"": ""SFC-331"",
+""path"": ""Chassis/Brakes""
+    }","MATCH","Bucket 3","Part Revision / Supersession Note vs Base Description"
+"P372","{
+      ""partId"": ""PART-10743"",
+""description"": ""Wheel Hub Bearing Unit, Front Right"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10744"",
+""description"": ""Wheel Hub Bearing Unit, Front Right, Updated Design"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","MATCH","Bucket 3","Part Revision / Supersession Note vs Base Description"
+"P373","{
+      ""partId"": ""PART-10745"",
+""description"": ""Radiator Assembly, Aluminum"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10746"",
+""description"": ""Radiator Assembly, Aluminum, Rev C Production"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","MATCH","Bucket 3","Part Revision / Supersession Note vs Base Description"
+"P374","{
+      ""partId"": ""PART-10747"",
+""description"": ""Ignition Coil Pack, Cyl 4"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10748"",
+""description"": ""Ignition Coil Pack, Cyl 4, Current Production"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","MATCH","Bucket 3","Part Revision / Supersession Note vs Base Description"
+"P375","{
+      ""partId"": ""PART-10749"",
+""description"": ""Steering Angle Sensor Module"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10750"",
+""description"": ""Steering Angle Sensor Module, ECN-Revised"",
+""sfc"": ""SFC-341"",
+""path"": ""Chassis/Steering""
+    }","MATCH","Bucket 3","Part Revision / Supersession Note vs Base Description"
+"P376","{
+      ""partId"": ""PART-10751"",
+""description"": ""Brake Rotor, Front, Vented"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10752"",
+""description"": ""Brake Caliper Piston, Front"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Brake Rotor vs Brake Caliper Piston)"
+"P377","{
+      ""partId"": ""PART-10753"",
+""description"": ""Brake Pad Set, Rear"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10754"",
+""description"": ""Parking Brake Cable, Rear"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Brake Pad Set vs Parking Brake Cable)"
+"P378","{
+      ""partId"": ""PART-10755"",
+""description"": ""Brake Master Cylinder"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10756"",
+""description"": ""Brake Booster, Vacuum"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Brake Master Cylinder vs Brake Booster)"
+"P379","{
+      ""partId"": ""PART-10757"",
+""description"": ""Brake Fluid Reservoir"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10758"",
+""description"": ""Brake Line, Rear Flexible Hose"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Brake Fluid Reservoir vs Brake Line)"
+"P380","{
+      ""partId"": ""PART-10759"",
+""description"": ""Wheel Speed Sensor, Front"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","{
+      ""partId"": ""PART-10760"",
+""description"": ""ABS Control Module"",
+""sfc"": ""SFC-330"",
+""path"": ""Chassis/Brakes""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Wheel Speed Sensor vs ABS Control Module)"
+"P381","{
+      ""partId"": ""PART-10761"",
+""description"": ""Water Pump Assembly"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10762"",
+""description"": ""Radiator Fan Shroud"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Water Pump Assembly vs Radiator Fan Shroud)"
+"P382","{
+      ""partId"": ""PART-10763"",
+""description"": ""Radiator Assembly, Aluminum"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10764"",
+""description"": ""Coolant Expansion Tank"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Radiator Assembly vs Coolant Expansion Tank)"
+"P383","{
+      ""partId"": ""PART-10765"",
+""description"": ""Thermostat Housing"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10766"",
+""description"": ""Radiator Hose, Lower"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Thermostat Housing vs Radiator Hose)"
+"P384","{
+      ""partId"": ""PART-10767"",
+""description"": ""Cooling Fan Motor"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10768"",
+""description"": ""Fan Clutch Assembly"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Cooling Fan Motor vs Fan Clutch Assembly)"
+"P385","{
+      ""partId"": ""PART-10769"",
+""description"": ""Coolant Temperature Sensor"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","{
+      ""partId"": ""PART-10770"",
+""description"": ""Auxiliary Coolant Pump"",
+""sfc"": ""SFC-612"",
+""path"": ""Engine/Cooling""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Coolant Temperature Sensor vs Auxiliary Coolant Pump)"
+"P386","{
+      ""partId"": ""PART-10771"",
+""description"": ""Fuel Injector Assy"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10772"",
+""description"": ""Fuel Tank Pressure Sensor"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Fuel Injector Assy vs Fuel Tank Pressure Sensor)"
+"P387","{
+      ""partId"": ""PART-10773"",
+""description"": ""Fuel Pump, In-Tank"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10774"",
+""description"": ""Fuel Filler Neck Assembly"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Fuel Pump vs Fuel Filler Neck Assembly)"
+"P388","{
+      ""partId"": ""PART-10775"",
+""description"": ""Fuel Rail Assembly"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10776"",
+""description"": ""Fuel Pressure Regulator"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Fuel Rail Assembly vs Fuel Pressure Regulator)"
+"P389","{
+      ""partId"": ""PART-10777"",
+""description"": ""Fuel Tank Assembly"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10778"",
+""description"": ""Fuel Vapor Canister"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Fuel Tank Assembly vs Fuel Vapor Canister)"
+"P390","{
+      ""partId"": ""PART-10779"",
+""description"": ""Fuel Level Sending Unit"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","{
+      ""partId"": ""PART-10780"",
+""description"": ""Fuel Line, High Pressure"",
+""sfc"": ""SFC-816"",
+""path"": ""Engine/Fuel System""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Fuel Level Sending Unit vs Fuel Line)"
+"P391","{
+      ""partId"": ""PART-10781"",
+""description"": ""Headlamp Assembly, LH"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10782"",
+""description"": ""Headlamp Adjuster Motor"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Headlamp Assembly vs Headlamp Adjuster Motor)"
+"P392","{
+      ""partId"": ""PART-10783"",
+""description"": ""Tail Lamp Assembly, RH"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10784"",
+""description"": ""Tail Lamp Wiring Harness"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Tail Lamp Assembly vs Tail Lamp Wiring Harness)"
+"P393","{
+      ""partId"": ""PART-10785"",
+""description"": ""Fog Lamp, Front Right"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10786"",
+""description"": ""Daytime Running Light Module"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Fog Lamp vs Daytime Running Light Module)"
+"P394","{
+      ""partId"": ""PART-10787"",
+""description"": ""Turn Signal Lamp, Front"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10788"",
+""description"": ""Hazard Warning Switch"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Turn Signal Lamp vs Hazard Warning Switch)"
+"P395","{
+      ""partId"": ""PART-10789"",
+""description"": ""License Plate Lamp"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","{
+      ""partId"": ""PART-10790"",
+""description"": ""Headlamp Washer Nozzle"",
+""sfc"": ""SFC-505"",
+""path"": ""Exterior/Lighting""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (License Plate Lamp vs Headlamp Washer Nozzle)"
+"P396","{
+      ""partId"": ""PART-10791"",
+""description"": ""Front Shock Absorber"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10792"",
+""description"": ""Front Sway Bar Link"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Front Shock Absorber vs Front Sway Bar Link)"
+"P397","{
+      ""partId"": ""PART-10793"",
+""description"": ""Coil Spring, Rear"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10794"",
+""description"": ""Strut Mount Bearing, Front"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Coil Spring vs Strut Mount Bearing)"
+"P398","{
+      ""partId"": ""PART-10795"",
+""description"": ""Control Arm, Lower, Front"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10796"",
+""description"": ""Control Arm Bushing"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Control Arm vs Control Arm Bushing)"
+"P399","{
+      ""partId"": ""PART-10797"",
+""description"": ""Ball Joint, Lower"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10798"",
+""description"": ""Suspension Height Sensor"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Ball Joint vs Suspension Height Sensor)"
+"P400","{
+      ""partId"": ""PART-10799"",
+""description"": ""Air Suspension Compressor"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","{
+      ""partId"": ""PART-10800"",
+""description"": ""Air Spring, Rear"",
+""sfc"": ""SFC-356"",
+""path"": ""Chassis/Suspension""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Air Suspension Compressor vs Air Spring)"
+"P401","{
+      ""partId"": ""PART-10801"",
+""description"": ""Clutch Disc Assembly"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10802"",
+""description"": ""Clutch Slave Cylinder"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Clutch Disc Assembly vs Clutch Slave Cylinder)"
+"P402","{
+      ""partId"": ""PART-10803"",
+""description"": ""Clutch Pressure Plate"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10804"",
+""description"": ""Clutch Master Cylinder"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Clutch Pressure Plate vs Clutch Master Cylinder)"
+"P403","{
+      ""partId"": ""PART-10805"",
+""description"": ""Flywheel Assembly"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10806"",
+""description"": ""Clutch Release Bearing"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Flywheel Assembly vs Clutch Release Bearing)"
+"P404","{
+      ""partId"": ""PART-10807"",
+""description"": ""Clutch Fork"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10808"",
+""description"": ""Clutch Pedal Position Sensor"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Clutch Fork vs Clutch Pedal Position Sensor)"
+"P405","{
+      ""partId"": ""PART-10809"",
+""description"": ""Pilot Bearing"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","{
+      ""partId"": ""PART-10810"",
+""description"": ""Clutch Hydraulic Line"",
+""sfc"": ""SFC-360"",
+""path"": ""Drivetrain/Clutch""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Pilot Bearing vs Clutch Hydraulic Line)"
+"P406","{
+      ""partId"": ""PART-10811"",
+""description"": ""Alternator Assembly, 150A"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","{
+      ""partId"": ""PART-10812"",
+""description"": ""Starter Motor Solenoid"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Alternator Assembly vs Starter Motor Solenoid)"
+"P407","{
+      ""partId"": ""PART-10813"",
+""description"": ""Alternator Voltage Regulator"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","{
+      ""partId"": ""PART-10814"",
+""description"": ""Starter Motor Assembly"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Alternator Voltage Regulator vs Starter Motor Assembly)"
+"P408","{
+      ""partId"": ""PART-10815"",
+""description"": ""Alternator Drive Pulley"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","{
+      ""partId"": ""PART-10816"",
+""description"": ""Starter Ring Gear"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Alternator Drive Pulley vs Starter Ring Gear)"
+"P409","{
+      ""partId"": ""PART-10817"",
+""description"": ""Alternator Bracket"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","{
+      ""partId"": ""PART-10818"",
+""description"": ""Battery Cable, Positive"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Alternator Bracket vs Battery Cable)"
+"P410","{
+      ""partId"": ""PART-10819"",
+""description"": ""Alternator Cooling Fan"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","{
+      ""partId"": ""PART-10820"",
+""description"": ""Battery Terminal Clamp"",
+""sfc"": ""SFC-450"",
+""path"": ""Electrical/Charging""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Alternator Cooling Fan vs Battery Terminal Clamp)"
+"P411","{
+      ""partId"": ""PART-10821"",
+""description"": ""Turbocharger Assembly"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10822"",
+""description"": ""Wastegate Actuator"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Turbocharger Assembly vs Wastegate Actuator)"
+"P412","{
+      ""partId"": ""PART-10823"",
+""description"": ""Intercooler Assembly"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10824"",
+""description"": ""Boost Pressure Sensor"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Intercooler Assembly vs Boost Pressure Sensor)"
+"P413","{
+      ""partId"": ""PART-10825"",
+""description"": ""Turbo Oil Feed Line"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10826"",
+""description"": ""Turbo Oil Drain Line"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Turbo Oil Feed Line vs Turbo Oil Drain Line)"
+"P414","{
+      ""partId"": ""PART-10827"",
+""description"": ""Blow-Off Valve"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10828"",
+""description"": ""Charge Air Pipe"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Blow-Off Valve vs Charge Air Pipe)"
+"P415","{
+      ""partId"": ""PART-10829"",
+""description"": ""Turbo Heat Shield"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","{
+      ""partId"": ""PART-10830"",
+""description"": ""Turbo Coolant Line"",
+""sfc"": ""SFC-419"",
+""path"": ""Engine/Forced Induction""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Turbo Heat Shield vs Turbo Coolant Line)"
+"P416","{
+      ""partId"": ""PART-10831"",
+""description"": ""Timing Chain Assembly"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10832"",
+""description"": ""Timing Chain Tensioner Guide"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Timing Chain Assembly vs Timing Chain Tensioner Guide)"
+"P417","{
+      ""partId"": ""PART-10833"",
+""description"": ""Timing Belt"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10834"",
+""description"": ""Timing Belt Idler Pulley"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Timing Belt vs Timing Belt Idler Pulley)"
+"P418","{
+      ""partId"": ""PART-10835"",
+""description"": ""Camshaft Sprocket"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10836"",
+""description"": ""Crankshaft Sprocket"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Camshaft Sprocket vs Crankshaft Sprocket)"
+"P419","{
+      ""partId"": ""PART-10837"",
+""description"": ""Timing Cover, Front"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10838"",
+""description"": ""Camshaft Position Actuator Solenoid"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Timing Cover vs Camshaft Position Actuator Solenoid)"
+"P420","{
+      ""partId"": ""PART-10839"",
+""description"": ""Variable Valve Timing Solenoid"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","{
+      ""partId"": ""PART-10840"",
+""description"": ""Timing Chain Guide Rail"",
+""sfc"": ""SFC-626"",
+""path"": ""Engine/Timing""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Variable Valve Timing Solenoid vs Timing Chain Guide Rail)"
+"P421","{
+      ""partId"": ""PART-10841"",
+""description"": ""Power Window Motor, Front Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10842"",
+""description"": ""Door Weatherstrip Seal, Front Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Power Window Motor vs Door Weatherstrip Seal)"
+"P422","{
+      ""partId"": ""PART-10843"",
+""description"": ""Door Lock Actuator"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10844"",
+""description"": ""Door Check Strap"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Door Lock Actuator vs Door Check Strap)"
+"P423","{
+      ""partId"": ""PART-10845"",
+""description"": ""Window Regulator Assembly"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10846"",
+""description"": ""Door Speaker Grille"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Window Regulator Assembly vs Door Speaker Grille)"
+"P424","{
+      ""partId"": ""PART-10847"",
+""description"": ""Door Hinge, Upper"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10848"",
+""description"": ""Door Latch Striker"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Door Hinge vs Door Latch Striker)"
+"P425","{
+      ""partId"": ""PART-10849"",
+""description"": ""Window Glass, Front Left"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","{
+      ""partId"": ""PART-10850"",
+""description"": ""Door Handle, Inner"",
+""sfc"": ""SFC-722"",
+""path"": ""Body/Doors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Window Glass vs Door Handle)"
+"P426","{
+      ""partId"": ""PART-10851"",
+""description"": ""Airbag Module, Driver"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10852"",
+""description"": ""Seat Belt Pretensioner, Driver"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Airbag Module vs Seat Belt Pretensioner)"
+"P427","{
+      ""partId"": ""PART-10853"",
+""description"": ""Side Curtain Airbag"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10854"",
+""description"": ""Occupant Classification Sensor"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Side Curtain Airbag vs Occupant Classification Sensor)"
+"P428","{
+      ""partId"": ""PART-10855"",
+""description"": ""Seat Belt Buckle, Front Left"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10856"",
+""description"": ""Airbag Control Module"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Seat Belt Buckle vs Airbag Control Module)"
+"P429","{
+      ""partId"": ""PART-10857"",
+""description"": ""Knee Airbag Module"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10858"",
+""description"": ""Seat Belt Retractor"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Knee Airbag Module vs Seat Belt Retractor)"
+"P430","{
+      ""partId"": ""PART-10859"",
+""description"": ""Airbag Clockspring"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","{
+      ""partId"": ""PART-10860"",
+""description"": ""Impact Sensor, Front"",
+""sfc"": ""SFC-771"",
+""path"": ""Interior/Restraints""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Airbag Clockspring vs Impact Sensor)"
+"P431","{
+      ""partId"": ""PART-10861"",
+""description"": ""EGR Valve, Electronic"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","{
+      ""partId"": ""PART-10862"",
+""description"": ""Catalytic Converter, Underfloor"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (EGR Valve vs Catalytic Converter)"
+"P432","{
+      ""partId"": ""PART-10863"",
+""description"": ""EVAP Purge Valve"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","{
+      ""partId"": ""PART-10864"",
+""description"": ""Oxygen Sensor, Downstream"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (EVAP Purge Valve vs Oxygen Sensor)"
+"P433","{
+      ""partId"": ""PART-10865"",
+""description"": ""EGR Cooler"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","{
+      ""partId"": ""PART-10866"",
+""description"": ""Diesel Particulate Filter"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (EGR Cooler vs Diesel Particulate Filter)"
+"P434","{
+      ""partId"": ""PART-10867"",
+""description"": ""EVAP Canister"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","{
+      ""partId"": ""PART-10868"",
+""description"": ""SCR Injector, Urea"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (EVAP Canister vs SCR Injector)"
+"P435","{
+      ""partId"": ""PART-10869"",
+""description"": ""PCV Valve"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","{
+      ""partId"": ""PART-10870"",
+""description"": ""NOx Sensor"",
+""sfc"": ""SFC-420"",
+""path"": ""Engine/Emissions""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (PCV Valve vs NOx Sensor)"
+"P436","{
+      ""partId"": ""PART-10871"",
+""description"": ""Front Wheel Bearing Hub"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10872"",
+""description"": ""Wheel Lug Nut, M14x1.5"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Front Wheel Bearing Hub vs Wheel Lug Nut)"
+"P437","{
+      ""partId"": ""PART-10873"",
+""description"": ""Wheel Speed Sensor Ring"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10874"",
+""description"": ""Wheel Balance Weight"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Wheel Speed Sensor Ring vs Wheel Balance Weight)"
+"P438","{
+      ""partId"": ""PART-10875"",
+""description"": ""Alloy Wheel Rim"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10876"",
+""description"": ""Wheel Center Cap"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Alloy Wheel Rim vs Wheel Center Cap)"
+"P439","{
+      ""partId"": ""PART-10877"",
+""description"": ""Wheel Bearing Seal"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10878"",
+""description"": ""Spare Wheel Carrier"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Wheel Bearing Seal vs Spare Wheel Carrier)"
+"P440","{
+      ""partId"": ""PART-10879"",
+""description"": ""TPMS Sensor"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","{
+      ""partId"": ""PART-10880"",
+""description"": ""Valve Stem, Tire"",
+""sfc"": ""SFC-335"",
+""path"": ""Chassis/Wheels""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (TPMS Sensor vs Valve Stem)"
+"P441","{
+      ""partId"": ""PART-10881"",
+""description"": ""Blower Motor, HVAC"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10882"",
+""description"": ""Cabin Air Recirculation Door Actuator"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Blower Motor vs Cabin Air Recirculation Door Actuator)"
+"P442","{
+      ""partId"": ""PART-10883"",
+""description"": ""A/C Compressor Assembly"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10884"",
+""description"": ""Evaporator Core"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (A/C Compressor Assembly vs Evaporator Core)"
+"P443","{
+      ""partId"": ""PART-10885"",
+""description"": ""Heater Core"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10886"",
+""description"": ""Cabin Air Filter Element"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Heater Core vs Cabin Air Filter Element)"
+"P444","{
+      ""partId"": ""PART-10887"",
+""description"": ""A/C Condenser"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10888"",
+""description"": ""Blend Door Actuator"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (A/C Condenser vs Blend Door Actuator)"
+"P445","{
+      ""partId"": ""PART-10889"",
+""description"": ""Refrigerant Expansion Valve"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","{
+      ""partId"": ""PART-10890"",
+""description"": ""HVAC Control Head"",
+""sfc"": ""SFC-906"",
+""path"": ""HVAC/Climate Control""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Refrigerant Expansion Valve vs HVAC Control Head)"
+"P446","{
+      ""partId"": ""PART-10891"",
+""description"": ""Rack and Pinion Steering Gear"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10892"",
+""description"": ""Steering Column Intermediate Shaft"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Rack and Pinion Steering Gear vs Steering Column Intermediate Shaft)"
+"P447","{
+      ""partId"": ""PART-10893"",
+""description"": ""Power Steering Pump"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10894"",
+""description"": ""Steering Wheel Angle Sensor"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Power Steering Pump vs Steering Wheel Angle Sensor)"
+"P448","{
+      ""partId"": ""PART-10895"",
+""description"": ""Tie Rod End, Outer"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10896"",
+""description"": ""Steering Rack Boot"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Tie Rod End vs Steering Rack Boot)"
+"P449","{
+      ""partId"": ""PART-10897"",
+""description"": ""Power Steering Fluid Reservoir"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10898"",
+""description"": ""Steering Damper"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Power Steering Fluid Reservoir vs Steering Damper)"
+"P450","{
+      ""partId"": ""PART-10899"",
+""description"": ""Steering Coupler"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","{
+      ""partId"": ""PART-10900"",
+""description"": ""Idler Arm Assembly"",
+""sfc"": ""SFC-345"",
+""path"": ""Chassis/Steering""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Steering Coupler vs Idler Arm Assembly)"
+"P451","{
+      ""partId"": ""PART-10901"",
+""description"": ""Battery, AGM, 70Ah"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10902"",
+""description"": ""Battery Junction Box"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Battery vs Battery Junction Box)"
+"P452","{
+      ""partId"": ""PART-10903"",
+""description"": ""Battery Tray Bracket"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10904"",
+""description"": ""Battery Sensor, IBS"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Battery Tray Bracket vs Battery Sensor)"
+"P453","{
+      ""partId"": ""PART-10905"",
+""description"": ""Battery Cable, Negative"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10906"",
+""description"": ""Battery Vent Hose"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Battery Cable vs Battery Vent Hose)"
+"P454","{
+      ""partId"": ""PART-10907"",
+""description"": ""Battery Hold-Down Clamp"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10908"",
+""description"": ""Battery Heat Shield"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Battery Hold-Down Clamp vs Battery Heat Shield)"
+"P455","{
+      ""partId"": ""PART-10909"",
+""description"": ""Auxiliary Battery, 12V"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","{
+      ""partId"": ""PART-10910"",
+""description"": ""Battery Disconnect Switch"",
+""sfc"": ""SFC-461"",
+""path"": ""Electrical/Battery""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Auxiliary Battery vs Battery Disconnect Switch)"
+"P456","{
+      ""partId"": ""PART-10911"",
+""description"": ""Exhaust Manifold, Cast Iron"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","{
+      ""partId"": ""PART-10912"",
+""description"": ""Exhaust Flex Pipe Coupling"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Exhaust Manifold vs Exhaust Flex Pipe Coupling)"
+"P457","{
+      ""partId"": ""PART-10913"",
+""description"": ""Catalytic Converter, Front"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","{
+      ""partId"": ""PART-10914"",
+""description"": ""Exhaust Heat Shield"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Catalytic Converter vs Exhaust Heat Shield)"
+"P458","{
+      ""partId"": ""PART-10915"",
+""description"": ""Exhaust Downpipe"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","{
+      ""partId"": ""PART-10916"",
+""description"": ""Muffler, Rear"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Exhaust Downpipe vs Muffler)"
+"P459","{
+      ""partId"": ""PART-10917"",
+""description"": ""Exhaust Hanger Bracket"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","{
+      ""partId"": ""PART-10918"",
+""description"": ""Resonator, Mid-Pipe"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Exhaust Hanger Bracket vs Resonator)"
+"P460","{
+      ""partId"": ""PART-10919"",
+""description"": ""Oxygen Sensor Bung"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","{
+      ""partId"": ""PART-10920"",
+""description"": ""Exhaust Clamp"",
+""sfc"": ""SFC-620"",
+""path"": ""Exhaust/Front""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Oxygen Sensor Bung vs Exhaust Clamp)"
+"P461","{
+      ""partId"": ""PART-10921"",
+""description"": ""Camshaft Position Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10922"",
+""description"": ""Oil Pressure Switch"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Camshaft Position Sensor vs Oil Pressure Switch)"
+"P462","{
+      ""partId"": ""PART-10923"",
+""description"": ""Crankshaft Position Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10924"",
+""description"": ""Coolant Level Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Crankshaft Position Sensor vs Coolant Level Sensor)"
+"P463","{
+      ""partId"": ""PART-10925"",
+""description"": ""Knock Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10926"",
+""description"": ""Intake Air Temperature Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Knock Sensor vs Intake Air Temperature Sensor)"
+"P464","{
+      ""partId"": ""PART-10927"",
+""description"": ""Throttle Position Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10928"",
+""description"": ""Fuel Tank Pressure Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Throttle Position Sensor vs Fuel Tank Pressure Sensor)"
+"P465","{
+      ""partId"": ""PART-10929"",
+""description"": ""Manifold Absolute Pressure Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","{
+      ""partId"": ""PART-10930"",
+""description"": ""Exhaust Gas Temperature Sensor"",
+""sfc"": ""SFC-416"",
+""path"": ""Engine/Sensors""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Manifold Absolute Pressure Sensor vs Exhaust Gas Temperature Sensor)"
+"P466","{
+      ""partId"": ""PART-10931"",
+""description"": ""Trunk Lid Hinge, Left"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","{
+      ""partId"": ""PART-10932"",
+""description"": ""Trunk Lid Gas Strut"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Trunk Lid Hinge vs Trunk Lid Gas Strut)"
+"P467","{
+      ""partId"": ""PART-10933"",
+""description"": ""Rear Bumper Cover"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","{
+      ""partId"": ""PART-10934"",
+""description"": ""Rear Bumper Reinforcement Beam"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Rear Bumper Cover vs Rear Bumper Reinforcement Beam)"
+"P468","{
+      ""partId"": ""PART-10935"",
+""description"": ""Tailgate Latch Assembly"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","{
+      ""partId"": ""PART-10936"",
+""description"": ""Tailgate Wiring Harness"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Tailgate Latch Assembly vs Tailgate Wiring Harness)"
+"P469","{
+      ""partId"": ""PART-10937"",
+""description"": ""Rear Spoiler Assembly"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","{
+      ""partId"": ""PART-10938"",
+""description"": ""License Plate Bracket"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Rear Spoiler Assembly vs License Plate Bracket)"
+"P470","{
+      ""partId"": ""PART-10939"",
+""description"": ""Trunk Lock Actuator"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","{
+      ""partId"": ""PART-10940"",
+""description"": ""Rear Backup Camera"",
+""sfc"": ""SFC-725"",
+""path"": ""Body/Rear""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Trunk Lock Actuator vs Rear Backup Camera)"
+"P471","{
+      ""partId"": ""PART-10941"",
+""description"": ""Ignition Coil Pack, Cyl 3"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10942"",
+""description"": ""Distributor Cap Assembly"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Ignition Coil Pack vs Distributor Cap Assembly)"
+"P472","{
+      ""partId"": ""PART-10943"",
+""description"": ""Spark Plug, Iridium"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10944"",
+""description"": ""Ignition Lock Cylinder"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Spark Plug vs Ignition Lock Cylinder)"
+"P473","{
+      ""partId"": ""PART-10945"",
+""description"": ""Ignition Switch"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10946"",
+""description"": ""Spark Plug Wire Set"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Ignition Switch vs Spark Plug Wire Set)"
+"P474","{
+      ""partId"": ""PART-10947"",
+""description"": ""Crank Sensor Trigger Wheel"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10948"",
+""description"": ""Ignition Control Module"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Crank Sensor Trigger Wheel vs Ignition Control Module)"
+"P475","{
+      ""partId"": ""PART-10949"",
+""description"": ""Coil-On-Plug Boot"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","{
+      ""partId"": ""PART-10950"",
+""description"": ""Ignition Relay"",
+""sfc"": ""SFC-415"",
+""path"": ""Engine/Ignition""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Coil-On-Plug Boot vs Ignition Relay)"
+"P476","{
+      ""partId"": ""PART-10951"",
+""description"": ""Windshield Wiper Motor"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10952"",
+""description"": ""Wiper Linkage Assembly"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Windshield Wiper Motor vs Wiper Linkage Assembly)"
+"P477","{
+      ""partId"": ""PART-10953"",
+""description"": ""Wiper Blade, Front Left"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10954"",
+""description"": ""Washer Fluid Pump"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Wiper Blade vs Washer Fluid Pump)"
+"P478","{
+      ""partId"": ""PART-10955"",
+""description"": ""Wiper Arm Assembly"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10956"",
+""description"": ""Washer Nozzle, Front"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Wiper Arm Assembly vs Washer Nozzle)"
+"P479","{
+      ""partId"": ""PART-10957"",
+""description"": ""Rain Sensor, Windshield"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10958"",
+""description"": ""Wiper Relay Module"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Rain Sensor vs Wiper Relay Module)"
+"P480","{
+      ""partId"": ""PART-10959"",
+""description"": ""Rear Wiper Motor"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","{
+      ""partId"": ""PART-10960"",
+""description"": ""Washer Fluid Reservoir"",
+""sfc"": ""SFC-508"",
+""path"": ""Exterior/Wipers""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Rear Wiper Motor vs Washer Fluid Reservoir)"
+"P481","{
+      ""partId"": ""PART-10961"",
+""description"": ""Cabin Air Filter Element"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","{
+      ""partId"": ""PART-10962"",
+""description"": ""Cabin Air Filter Housing"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Cabin Air Filter Element vs Cabin Air Filter Housing)"
+"P482","{
+      ""partId"": ""PART-10963"",
+""description"": ""Cabin Air Filter Access Door"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","{
+      ""partId"": ""PART-10964"",
+""description"": ""HVAC Recirculation Flap"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Cabin Air Filter Access Door vs HVAC Recirculation Flap)"
+"P483","{
+      ""partId"": ""PART-10965"",
+""description"": ""Cabin Air Filter Frame"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","{
+      ""partId"": ""PART-10966"",
+""description"": ""Air Duct, HVAC Distribution"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Cabin Air Filter Frame vs Air Duct)"
+"P484","{
+      ""partId"": ""PART-10967"",
+""description"": ""Odor Sensor, Cabin Air"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","{
+      ""partId"": ""PART-10968"",
+""description"": ""Pollen Filter Cartridge"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Odor Sensor vs Pollen Filter Cartridge)"
+"P485","{
+      ""partId"": ""PART-10969"",
+""description"": ""HVAC Housing Seal"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","{
+      ""partId"": ""PART-10970"",
+""description"": ""Cabin Air Intake Grille"",
+""sfc"": ""SFC-905"",
+""path"": ""HVAC/Filtration""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (HVAC Housing Seal vs Cabin Air Intake Grille)"
+"P486","{
+      ""partId"": ""PART-10971"",
+""description"": ""Hex Nut, M10, Zinc Plated"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10972"",
+""description"": ""Wheel Lug Bolt, M14x1.5"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Hex Nut vs Wheel Lug Bolt)"
+"P487","{
+      ""partId"": ""PART-10973"",
+""description"": ""Flange Bolt, M8"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10974"",
+""description"": ""Cotter Pin, Suspension"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Flange Bolt vs Cotter Pin)"
+"P488","{
+      ""partId"": ""PART-10975"",
+""description"": ""Ball Joint Stud Nut"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10976"",
+""description"": ""Sway Bar End Link Nut"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Ball Joint Stud Nut vs Sway Bar End Link Nut)"
+"P489","{
+      ""partId"": ""PART-10977"",
+""description"": ""Self-Tapping Screw, Body Panel"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10978"",
+""description"": ""Push Rivet Fastener, Trim"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Self-Tapping Screw vs Push Rivet Fastener)"
+"P490","{
+      ""partId"": ""PART-10979"",
+""description"": ""Torque-to-Yield Head Bolt"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","{
+      ""partId"": ""PART-10980"",
+""description"": ""Locking Wheel Nut Set"",
+""sfc"": ""SFC-991"",
+""path"": ""Fasteners/Chassis""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Torque-to-Yield Head Bolt vs Locking Wheel Nut Set)"
+"P491","{
+      ""partId"": ""PART-10981"",
+""description"": ""Instrument Cluster Assembly"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","{
+      ""partId"": ""PART-10982"",
+""description"": ""Fuel Gauge Sender Wiring"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Instrument Cluster Assembly vs Fuel Gauge Sender Wiring)"
+"P492","{
+      ""partId"": ""PART-10983"",
+""description"": ""Speedometer Sensor"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","{
+      ""partId"": ""PART-10984"",
+""description"": ""Tachometer Assembly"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Speedometer Sensor vs Tachometer Assembly)"
+"P493","{
+      ""partId"": ""PART-10985"",
+""description"": ""Dashboard Warning Light Module"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","{
+      ""partId"": ""PART-10986"",
+""description"": ""Odometer Display Unit"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Dashboard Warning Light Module vs Odometer Display Unit)"
+"P494","{
+      ""partId"": ""PART-10987"",
+""description"": ""Trip Computer Module"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","{
+      ""partId"": ""PART-10988"",
+""description"": ""Speed Sensor, Transmission"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Trip Computer Module vs Speed Sensor)"
+"P495","{
+      ""partId"": ""PART-10989"",
+""description"": ""Backlight Dimmer Switch"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","{
+      ""partId"": ""PART-10990"",
+""description"": ""Gauge Cluster Housing"",
+""sfc"": ""SFC-472"",
+""path"": ""Electrical/Instrumentation""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Backlight Dimmer Switch vs Gauge Cluster Housing)"
+"P496","{
+      ""partId"": ""PART-10991"",
+""description"": ""Rear Differential Assembly"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10992"",
+""description"": ""Differential Cover Plate"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Rear Differential Assembly vs Differential Cover Plate)"
+"P497","{
+      ""partId"": ""PART-10993"",
+""description"": ""Ring and Pinion Set"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10994"",
+""description"": ""Differential Output Seal"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Ring and Pinion Set vs Differential Output Seal)"
+"P498","{
+      ""partId"": ""PART-10995"",
+""description"": ""Limited Slip Clutch Pack"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10996"",
+""description"": ""Differential Vent Hose"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Limited Slip Clutch Pack vs Differential Vent Hose)"
+"P499","{
+      ""partId"": ""PART-10997"",
+""description"": ""Axle Bearing, Rear"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-10998"",
+""description"": ""Differential Fill Plug"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Axle Bearing vs Differential Fill Plug)"
+"P500","{
+      ""partId"": ""PART-10999"",
+""description"": ""Transfer Case Assembly"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","{
+      ""partId"": ""PART-11000"",
+""description"": ""Differential Mount Bracket"",
+""sfc"": ""SFC-352"",
+""path"": ""Drivetrain/Differential""
+    }","NON-MATCH","Bucket 4","Same Subsystem, Different Function (Transfer Case Assembly vs Differential Mount Bracket)"

@@ -39,6 +39,13 @@ The web dashboard supports two primary modes of operation:
    - **Download Raw Predictions (CSV)**: Exports `raw_predictions.csv` with pair-by-pair predictions, scores, and outcomes (TP/FP/FN/TN).
    - **Download Summary Metrics (CSV)**: Exports `summary_metrics.csv` with per-bucket and pooled evaluation metrics.
 
+### Bundled Golden Dataset & Experiment Results
+
+The repository includes ready-to-use evaluation datasets in `src/main/resources/boms/`:
+
+- **`bom_entity_matching_golden_dataset.csv`**: Full benchmark dataset with pre-labeled ground truth pairs across difficulty buckets. Upload this file directly in Step 1 of the dashboard to run evaluation benchmarks.
+- **`raw_predictions-2.csv`**: Sample experiment output file containing model predictions, cosine vector scores, outcome classifications, and step-by-step LLM reasoning chains.
+
 ---
 
 ## How It Works
