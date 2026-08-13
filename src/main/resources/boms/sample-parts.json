@@ -1,0 +1,20 @@
+{
+  "parts": [
+    {
+      "partId": "MOCK-PART-001",
+      "description": "Synthetic Sample Brake Pad Set, Front Axle Disc"
+    },
+    {
+      "partId": "MOCK-PART-002",
+      "description": "Synthetic Sample Engine Oil Filter Component"
+    },
+    {
+      "partId": "MOCK-PART-003",
+      "description": "Synthetic Sample Electronic Control Module Assembly"
+    },
+    {
+      "partId": "MOCK-PART-004",
+      "description": "Synthetic Sample Rear Suspension Coil Spring"
+    }
+  ]
+}

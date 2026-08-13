@@ -1,0 +1,85 @@
+{
+  "data": {
+    "equipments": [
+      {
+        "uid": "bE3eD",
+        "equipmentType": "TRACTOR",
+        "equipmentStatus": "ACTIVE",
+        "complianceStatus": "Compliant",
+        "hasBom": true,
+        "sceBomItems": [
+          {
+            "partId": "TEST-ROOT-001",
+            "description": "Software, Synthetic Root Module Activation",
+            "sfc": "AAA710",
+            "sceBomItems": [
+              {
+                "partId": "TEST-CHILD-001",
+                "description": "Software, Synthetic Child Key Component 1",
+                "sfc": "OSX310",
+                "sceBomItems": [
+                  {
+                    "partId": "TEST-LEAF-LABEL",
+                    "description": "Synthetic Test Label Item",
+                    "sfc": null,
+                    "sceBomItems": []
+                  },
+                  {
+                    "partId": "TEST-LEAF-INSTR",
+                    "description": "Instructions, Synthetic Installation Guide",
+                    "sfc": "OSZ270",
+                    "sceBomItems": []
+                  }
+                ]
+              },
+              {
+                "partId": "TEST-CHILD-002",
+                "description": "Software, Synthetic Child Key Component 2",
+                "sfc": "OSX310",
+                "sceBomItems": [
+                  {
+                    "partId": "TEST-LEAF-LABEL",
+                    "description": "Synthetic Test Label Item",
+                    "sfc": null,
+                    "sceBomItems": []
+                  },
+                  {
+                    "partId": "TEST-LEAF-DIAG",
+                    "description": "Diagnostic Software Kit, Synthetic Test Suite",
+                    "sfc": "OSZ270",
+                    "sceBomItems": []
+                  },
+                  {
+                    "partId": "TEST-LEAF-INSTR",
+                    "description": "Instructions, Synthetic Installation Guide",
+                    "sfc": "OSZ270",
+                    "sceBomItems": []
+                  }
+                ]
+              },
+              {
+                "partId": "TEST-CHILD-003",
+                "description": "Software, Synthetic Child Key Component 3",
+                "sfc": "OSX310",
+                "sceBomItems": [
+                  {
+                    "partId": "TEST-LEAF-LABEL",
+                    "description": "Synthetic Test Label Item",
+                    "sfc": null,
+                    "sceBomItems": []
+                  },
+                  {
+                    "partId": "TEST-LEAF-INSTR",
+                    "description": "Instructions, Synthetic Installation Guide",
+                    "sfc": "OSZ270",
+                    "sceBomItems": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

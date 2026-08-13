@@ -1,0 +1,27 @@
+# PostgreSQL Configuration
+# Uncomment and configure these properties to enable pgvector support
+
+# Required: PostgreSQL connection settings
+#quarkus.datasource.db-kind=postgresql
+#quarkus.datasource.username=postgres
+#quarkus.datasource.password=postgres
+#quarkus.datasource.jdbc.url=jdbc:postgresql://localhost:5432/parts_db
+
+# Optional: PGVector table configuration
+#pgvector.table.name=part_embeddings
+#pgvector.dimension=384
+
+# Optional: Pair builder configuration (default is false)
+#pair.builder.require-same-sfc=false
+
+# Optional: Connection pool settings for production
+#quarkus.datasource.jdbc.min-size=5
+#quarkus.datasource.jdbc.max-size=20
+
+# Optional: Enable SSL for production
+#quarkus.datasource.jdbc.url=jdbc:postgresql://localhost:5432/parts_db?ssl=true&sslmode=require
+
+# LLM Evaluation Configuration
+OPENAI_API_KEY=YOUR_API_KEY
+evaluation.prompt.type=zero-shot
+evaluation.prompt.detail=simple

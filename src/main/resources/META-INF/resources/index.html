@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Parts Evaluator Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 20px; background-color: #f4f7f6; color: #333; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; }
+        .step { display: none; padding: 20px; border: 1px solid #e0e0e0; border-radius: 5px; margin-top: 20px; }
+        .active { display: block; }
+        input[type="file"] { margin: 10px 0; }
+        button { background-color: #3498db; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; font-size: 16px; }
+        button:hover { background-color: #2980b9; }
+        button:disabled { background-color: #95a5a6; cursor: not-allowed; }
+        .progress-container { width: 100%; background-color: #e0e0e0; border-radius: 4px; margin-top: 20px; }
+        .progress-bar { width: 0%; height: 30px; background-color: #2ecc71; border-radius: 4px; transition: width 0.3s; line-height: 30px; color: white; text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>LLM Parts Evaluator Dashboard</h1>
+    
+    <div id="step-upload" class="step active">
+        <h2>Step 1: Upload BOMs or Golden Dataset</h2>
+        <form id="uploadForm">
+            <p>Upload files or leave empty to use default local boms (bom-a.json and bom-b.json).</p>
+            <label>BOM A: <input type="file" id="bomA"></label><br>
+            <label>BOM B: <input type="file" id="bomB"></label><br>
+            <hr style="margin: 15px 0;">
+            <p><strong>OR</strong> Upload a Golden Dataset CSV (Overrides BOMs)</p>
+            <label>Golden CSV: <input type="file" id="goldenCsv"></label><br><br>
+            <button type="submit">Stage Pairs</button>
+        </form>
+    </div>
+
+    <div id="step-staged" class="step">
+        <h2>Step 2: Start Evaluation</h2>
+        <p>PairBuilder successfully generated <strong id="pairCount">0</strong> pairs, and randomly sampled <strong id="sampledCount">0</strong> for evaluation.</p>
+        <div id="stagedTableContainer" style="max-height: 300px; overflow-y: auto; margin-bottom: 20px; border: 1px solid #ddd;"></div>
+        <button id="btnStart" onclick="startEvaluation()">Trigger LLM Evaluator</button>
+    </div>
+
+    <div id="step-progress" class="step">
+        <h2>Step 3: Evaluating with LLM...</h2>
+        <p>Status: <span id="statusText">RUNNING</span> (<span id="evaluatedCount">0</span> / <span id="totalCount">0</span>)</p>
+        <div class="progress-container">
+            <div id="progressBar" class="progress-bar">0%</div>
+        </div>
+    </div>
+
+    <div id="step-results" class="step">
+        <h2>Step 4: Final Results</h2>
+        <div style="margin-bottom: 20px;">
+            <button id="btnDownloadRaw" onclick="downloadCsv('raw')">Download Raw Predictions (CSV)</button>
+            <button id="btnDownloadSummary" onclick="downloadCsv('summary')" style="margin-left: 10px;">Download Summary Metrics (CSV)</button>
+        </div>
+        <div id="resultsTable"></div>
+    </div>
+</div>
+
+<script>
+    let currentJobId = null;
+    let pollInterval = null;
+
+    document.getElementById('uploadForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const formData = new FormData();
+        const fileA = document.getElementById('bomA').files[0];
+        const fileB = document.getElementById('bomB').files[0];
+        const fileCsv = document.getElementById('goldenCsv').files[0];
+        
+        if (fileA) formData.append("bomA", fileA);
+        if (fileB) formData.append("bomB", fileB);
+        if (fileCsv) formData.append("goldenCsv", fileCsv);
+        
+        // Force the browser to set multipart/form-data boundary headers 
+        // even if no physical files were selected!
+        formData.append("dummy", "true");
+
+        const btn = e.target.querySelector('button');
+        btn.disabled = true;
+        btn.innerText = "Staging...";
+
+        fetch('/api/dashboard/stage', {
+            method: 'POST',
+            body: formData
+        })
+        .then(response => {
+            if (!response.ok) throw new Error("Upload failed");
+            return response.json();
+        })
+        .then(data => {
+            currentJobId = data.jobId;
+            document.getElementById('pairCount').innerText = data.pairCount;
+            document.getElementById('sampledCount').innerText = data.sampledCount;
+            
+            fetch(`/api/dashboard/staged/${currentJobId}`)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById('stagedTableContainer').innerHTML = html;
+                    showStep('step-staged');
+                });
+        })
+        .catch(err => {
+            alert('Error staging BOMs: ' + err.message);
+            btn.disabled = false;
+            btn.innerText = "Stage Pairs";
+        });
+    });
+
+    function startEvaluation() {
+        if (!currentJobId) return;
+        
+        document.getElementById('btnStart').disabled = true;
+        
+        fetch(`/api/dashboard/trigger/${currentJobId}`, { method: 'POST' })
+            .then(response => {
+                if(response.ok) {
+                    showStep('step-progress');
+                    pollStatus();
+                } else {
+                    alert('Failed to start evaluation!');
+                }
+            });
+    }
+
+    function pollStatus() {
+        pollInterval = setInterval(() => {
+            fetch(`/api/dashboard/status/${currentJobId}`)
+                .then(res => res.json())
+                .then(data => {
+                    document.getElementById('statusText').innerText = data.status;
+                    document.getElementById('evaluatedCount').innerText = data.evaluatedCount;
+                    document.getElementById('totalCount').innerText = data.totalCount;
+                    
+                    let perc = data.totalCount > 0 ? Math.round((data.evaluatedCount / data.totalCount) * 100) : 0;
+                    document.getElementById('progressBar').style.width = perc + '%';
+                    document.getElementById('progressBar').innerText = perc + '%';
+
+                    if (data.status === 'COMPLETED' || data.status === 'FAILED') {
+                        clearInterval(pollInterval);
+                        if (data.status === 'FAILED') {
+                            alert("Job Failed: " + data.errorMessage);
+                        } else {
+                            loadResults();
+                        }
+                    }
+                });
+        }, 1000);
+    }
+
+    function loadResults() {
+        fetch(`/api/dashboard/results/${currentJobId}`)
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById('resultsTable').innerHTML = html;
+                showStep('step-results');
+            });
+    }
+
+    function showStep(stepId) {
+        document.querySelectorAll('.step').forEach(el => el.classList.remove('active'));
+        document.getElementById(stepId).classList.add('active');
+    }
+
+    function downloadCsv(type) {
+        if (!currentJobId) return;
+        window.location.href = `/api/dashboard/export/${type}/${currentJobId}`;
+    }
+</script>
+</body>
+</html>
